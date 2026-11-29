@@ -1,7 +1,7 @@
 {
   "schema_version": "audit-2",
   "source_registry_review_date": "2026-11-28",
-  "meaning": "Инвентаризация инструкций. full_text: полный текст; sanitized_text: текст с исключёнными частными деталями; index_only: текст не опубликован. Сохранены маршрутизация и зависимости; частные триггеры и runtime_note исключены. Не подтверждение установленного runtime.",
+  "meaning": "Инвентаризация инструкций: full_text — полный текст; sanitized_text — текст с исключёнными частными деталями; sanitized_summary — редакционный конспект изученных правил; index_only — только запись реестра. Не подтверждение установленного runtime.",
   "skills": [
     {
       "id": "audio-transcribe",
@@ -16,7 +16,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/audio-transcribe/SKILL.md"
     },
     {
       "id": "bitrix-crm-comments",
@@ -36,7 +37,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/bitrix-crm-comments/SKILL.md"
     },
     {
       "id": "cad-dims",
@@ -68,7 +70,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/client-server-archive/AUDIT-SUMMARY.md"
     },
     {
       "id": "cn",
@@ -88,8 +91,9 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only",
-      "declared_name": "Калькуляции КП CN"
+      "audit_coverage": "sanitized_summary",
+      "declared_name": "Калькуляции КП CN",
+      "audit_path": "../skills/cn/AUDIT-SUMMARY.md"
     },
     {
       "id": "doc-to-markdown",
@@ -119,7 +123,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/doc-translate-inplace/SKILL.md"
     },
     {
       "id": "html-robocell-customer-cad",
@@ -132,7 +137,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html-robocell-customer-cad/AUDIT-SUMMARY.md"
     },
     {
       "id": "html-robocell-first-pass",
@@ -152,7 +158,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html-robocell-first-pass/AUDIT-SUMMARY.md"
     },
     {
       "id": "html-robocell-layout",
@@ -170,7 +177,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html-robocell-layout/AUDIT-SUMMARY.md"
     },
     {
       "id": "html-robocell-safety-estop",
@@ -185,7 +193,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html-robocell-safety-estop/AUDIT-SUMMARY.md"
     },
     {
       "id": "html-robocell-visual",
@@ -200,7 +209,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html-robocell-visual/AUDIT-SUMMARY.md"
     },
     {
       "id": "html3d-concept-qa",
@@ -215,7 +225,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html3d-concept-qa/AUDIT-SUMMARY.md"
     },
     {
       "id": "human-writing",
@@ -266,7 +277,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/kp-pptx-build/AUDIT-SUMMARY.md"
     },
     {
       "id": "office-render-qa",
@@ -309,7 +321,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/price-list-normalize/SKILL.md"
     },
     {
       "id": "robocell-cost-path",
@@ -322,7 +335,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/robocell-cost-path/AUDIT-SUMMARY.md"
     },
     {
       "id": "sharepoint-public-fetch",
@@ -335,7 +349,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/sharepoint-public-fetch/SKILL.md"
     },
     {
       "id": "siegmund-robocell-fixturing",
@@ -350,7 +365,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/siegmund-robocell-fixturing/AUDIT-SUMMARY.md"
     },
     {
       "id": "video-contact-sheets",
@@ -380,7 +396,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/welding-knowledge-base/AUDIT-SUMMARY.md"
     },
     {
       "id": "photorealism-qa",
@@ -430,7 +447,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../.agents/skills/wow-art-direction-gate/AUDIT-SUMMARY.md"
     },
     {
       "id": "kuka-sim-native-cell",
@@ -448,7 +466,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/kuka-sim-native-cell/SKILL.md"
     },
     {
       "id": "cad-format-fidelity",
@@ -547,7 +566,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/design-portfolio-selection/SKILL.md"
     },
     {
       "id": "product-card-infographic",
@@ -573,7 +593,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/product-card-infographic/AUDIT-SUMMARY.md"
     },
     {
       "id": "responsive-animation-acceptance",
@@ -591,7 +612,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/responsive-animation-acceptance/SKILL.md"
     },
     {
       "id": "website-archive-recovery",
@@ -607,7 +629,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/website-archive-recovery/SKILL.md"
     },
     {
       "id": "mechanical-test-rig-qa",
@@ -624,7 +647,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/mechanical-test-rig-qa/SKILL.md"
     },
     {
       "id": "genealogy-source-triangulation",
@@ -640,7 +664,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/genealogy-source-triangulation/SKILL.md"
     },
     {
       "id": "supplier-quotation-brief",
@@ -658,7 +683,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/supplier-quotation-brief/SKILL.md"
     },
     {
       "id": "contract-payment-audit",
@@ -678,7 +704,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/contract-payment-audit/SKILL.md"
     },
     {
       "id": "industrial-vision-qualification",
@@ -697,7 +724,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/industrial-vision-qualification/SKILL.md"
     },
     {
       "id": "external-skill-discovery",
@@ -794,7 +822,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/cad-deterministic-validator/SKILL.md"
     },
     {
       "id": "cad-brep-mesh-health",
@@ -813,7 +842,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/cad-brep-mesh-health/SKILL.md"
     },
     {
       "id": "freecad-headless-workflow",
@@ -832,7 +862,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/freecad-headless-workflow/SKILL.md"
     },
     {
       "id": "parametric-geometry-guardrails",
@@ -850,7 +881,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/parametric-geometry-guardrails/SKILL.md"
     },
     {
       "id": "windows-winui-validation",
@@ -871,7 +903,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/windows-winui-validation/SKILL.md"
     },
     {
       "id": "browser-journey-qa",
@@ -911,7 +944,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/webgl-water-motion-qa/SKILL.md"
     },
     {
       "id": "web-animation-performance-loop",
@@ -930,7 +964,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/web-animation-performance-loop/SKILL.md"
     },
     {
       "id": "design-evidence-critique",
@@ -949,7 +984,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/design-evidence-critique/SKILL.md"
     },
     {
       "id": "b2b-evidence-outreach",
@@ -968,7 +1004,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/b2b-evidence-outreach/SKILL.md"
     },
     {
       "id": "customer-business-case",
@@ -987,7 +1024,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/customer-business-case/SKILL.md"
     },
     {
       "id": "visual-concept-production",
@@ -1006,7 +1044,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/visual-concept-production/SKILL.md"
     },
     {
       "id": "prompt-iteration-engine",
@@ -1051,7 +1090,8 @@
       ],
       "status": "active",
       "origin": "2026-11-20-marketplace",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/marketplace-cover-qa/AUDIT-SUMMARY.md"
     },
     {
       "id": "kp-task-statement",
@@ -1073,7 +1113,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-user-request",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/kp-task-statement/AUDIT-SUMMARY.md"
     },
     {
       "id": "kp-customer-logo",
@@ -1088,7 +1129,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-25-user-request",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/kp-customer-logo/SKILL.md"
     },
     {
       "id": "character-product-continuity",
@@ -1147,7 +1189,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-free-visual-production-guidance",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/layered-infographic-production/SKILL.md"
     },
     {
       "id": "video-continuity-production",
@@ -1166,7 +1209,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-free-visual-production-guidance",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/video-continuity-production/SKILL.md"
     },
     {
       "id": "kp-editorial-design",
@@ -1186,7 +1230,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-kp-design-regression",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/kp-editorial-design/AUDIT-SUMMARY.md"
     },
     {
       "id": "project-security-audit",
@@ -1232,7 +1277,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-robocell-core",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/robocell-engineering-core/SKILL.md"
     },
     {
       "id": "realism",
@@ -1279,7 +1325,8 @@
       ],
       "status": "active",
       "origin": "2026-11-27-ai-curriculum-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/local-agent-runtime/AUDIT-SUMMARY.md"
     },
     {
       "id": "requirements-traceability",
@@ -1405,7 +1452,8 @@
       ],
       "status": "active",
       "origin": "2026-11-27-aiu-analysis",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/commercial-site-audit/SKILL.md"
     },
     {
       "id": "data-redaction-preflight",
@@ -1436,7 +1484,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-27-deft-review",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/design-direction-contract/SKILL.md"
     },
     {
       "id": "design-correction-capture",
@@ -1450,7 +1499,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-27-deft-review",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/design-correction-capture/SKILL.md"
     },
     {
       "id": "web-ui-quality-audit",
@@ -1465,7 +1515,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-27-deft-review",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/web-ui-quality-audit/SKILL.md"
     },
     {
       "id": "sales-call-analysis",
@@ -1481,7 +1532,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-28-aiu-summary-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/sales-call-analysis/SKILL.md"
     },
     {
       "id": "transcript-to-content",
@@ -1499,7 +1551,8 @@
       ],
       "status": "active",
       "origin": "2026-11-28-aiu-summary-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/transcript-to-content/SKILL.md"
     },
     {
       "id": "customer-case-study",
@@ -1516,7 +1569,8 @@
       ],
       "status": "active",
       "origin": "2026-11-28-aiu-summary-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/customer-case-study/SKILL.md"
     },
     {
       "id": "ai-vendor-contract-review",
@@ -1532,7 +1586,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-28-aiu-anthropic-review",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/ai-vendor-contract-review/SKILL.md"
     },
     {
       "id": "mechanism-visual-explainer",
@@ -1547,7 +1602,8 @@
       "requires": [],
       "status": "active",
       "origin": "2026-11-28-deft-review",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/mechanism-visual-explainer/SKILL.md"
     },
     {
       "id": "browser-game-production",
@@ -1572,7 +1628,8 @@
       ],
       "status": "active",
       "origin": "2026-11-29-opengame-review",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/browser-game-production/SKILL.md"
     }
   ]
 }
