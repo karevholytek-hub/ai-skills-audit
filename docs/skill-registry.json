@@ -457,7 +457,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/kuka-sim-native-cell/SKILL.md"
     },
     {
       "id": "cad-format-fidelity",
@@ -556,7 +557,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/design-portfolio-selection/SKILL.md"
     },
     {
       "id": "product-card-infographic",
@@ -600,7 +602,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/responsive-animation-acceptance/SKILL.md"
     },
     {
       "id": "website-archive-recovery",
@@ -634,7 +637,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/mechanical-test-rig-qa/SKILL.md"
     },
     {
       "id": "genealogy-source-triangulation",
@@ -930,7 +934,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/webgl-water-motion-qa/SKILL.md"
     },
     {
       "id": "web-animation-performance-loop",
@@ -949,7 +954,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/web-animation-performance-loop/SKILL.md"
     },
     {
       "id": "design-evidence-critique",
@@ -968,7 +974,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/design-evidence-critique/SKILL.md"
     },
     {
       "id": "b2b-evidence-outreach",
@@ -987,7 +994,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/b2b-evidence-outreach/SKILL.md"
     },
     {
       "id": "customer-business-case",
@@ -1006,7 +1014,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/customer-business-case/SKILL.md"
     },
     {
       "id": "visual-concept-production",
@@ -1025,7 +1034,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/visual-concept-production/SKILL.md"
     },
     {
       "id": "prompt-iteration-engine",
@@ -1166,7 +1176,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-free-visual-production-guidance",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/layered-infographic-production/SKILL.md"
     },
     {
       "id": "video-continuity-production",
@@ -1185,7 +1196,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-free-visual-production-guidance",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/video-continuity-production/SKILL.md"
     },
     {
       "id": "kp-editorial-design",
@@ -1251,7 +1263,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-robocell-core",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/robocell-engineering-core/SKILL.md"
     },
     {
       "id": "realism",
@@ -1424,7 +1437,8 @@
       ],
       "status": "active",
       "origin": "2026-11-27-aiu-analysis",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/commercial-site-audit/SKILL.md"
     },
     {
       "id": "data-redaction-preflight",
