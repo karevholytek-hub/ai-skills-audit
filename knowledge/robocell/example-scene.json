@@ -1,0 +1,169 @@
+{
+  "schema": "robocell-1",
+  "units": {
+    "length": "mm",
+    "angle": "rad",
+    "time": "s"
+  },
+  "status": "SYNTHETIC_TEST_NOT_VENDOR_ROBOT",
+  "clearance_mm": 5,
+  "frames": [
+    {
+      "id": "world",
+      "origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "arm",
+      "parent": "world",
+      "origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "joint": {
+        "id": "J1",
+        "type": "revolute",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "max_speed": 2
+      }
+    },
+    {
+      "id": "fixture",
+      "parent": "world",
+      "origin_mm": [
+        300,
+        0,
+        0
+      ]
+    }
+  ],
+  "collision_spheres": [
+    {
+      "id": "arm_tip_envelope",
+      "frame": "arm",
+      "center_mm": [
+        100,
+        0,
+        0
+      ],
+      "radius_mm": 10
+    },
+    {
+      "id": "fixture_envelope",
+      "frame": "fixture",
+      "center_mm": [
+        0,
+        0,
+        0
+      ],
+      "radius_mm": 20
+    }
+  ],
+  "tcp": {
+    "frame": "arm",
+    "point_mm": [
+      100,
+      0,
+      0
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ]
+  },
+  "waypoints": [
+    {
+      "t_s": 0,
+      "q": {
+        "J1": 0
+      },
+      "weld_target": {
+        "frame": "world",
+        "point_mm": [
+          100,
+          0,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "position_tolerance_mm": 0.1,
+        "angle_tolerance_deg": 0.1
+      }
+    },
+    {
+      "t_s": 2,
+      "q": {
+        "J1": 1.5707963267948966
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "weld_A",
+      "duration_s": 20,
+      "resources": [
+        "robot",
+        "post_A"
+      ]
+    },
+    {
+      "id": "load_B",
+      "duration_s": 15,
+      "resources": [
+        "operator",
+        "post_B"
+      ]
+    },
+    {
+      "id": "swap",
+      "duration_s": 3,
+      "after": [
+        "weld_A",
+        "load_B"
+      ],
+      "resources": [
+        "robot",
+        "post_A",
+        "post_B"
+      ]
+    },
+    {
+      "id": "weld_B",
+      "duration_s": 20,
+      "after": [
+        "swap"
+      ],
+      "resources": [
+        "robot",
+        "post_B"
+      ]
+    },
+    {
+      "id": "load_A",
+      "duration_s": 15,
+      "after": [
+        "swap"
+      ],
+      "resources": [
+        "operator",
+        "post_A"
+      ]
+    }
+  ]
+}

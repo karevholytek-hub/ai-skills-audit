@@ -1,0 +1,31 @@
+{
+  "created_on": "2026-11-20",
+  "status": "INTENTIONAL_NONIMPORT",
+  "entries": [
+    {
+      "id": "openai--skills--figma-implement-design",
+      "reason": "Source uses Figma Developer Terms rather than an open redistribution license. Removed archived copy; only upstream link remains.",
+      "url": "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md"
+    },
+    {
+      "id": "vercel-labs/agent-skills",
+      "reason": "No root LICENSE found in inspected tree; kept in discovery index, no text mirrored.",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "remotion-dev/skills",
+      "reason": "No root LICENSE found in inspected tree; kept in discovery index, no text mirrored.",
+      "url": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "id": "podo/design-agent-skills",
+      "reason": "Aggregate/metacatalog with mixed upstream authors and potential duplicate methods; kept as discovery index.",
+      "url": "https://github.com/podo/design-agent-skills"
+    },
+    {
+      "id": "WordPress/agent-skills",
+      "reason": "GPL-2.0-or-later with redistribution obligations; retained as discovery link rather than mirror.",
+      "url": "https://github.com/WordPress/agent-skills"
+    }
+  ]
+}
