@@ -1,0 +1,29 @@
+name: Validate skill knowledge bases
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate internal knowledge router
+        run: python scripts/validate_kb.py
+      - name: Validate discovered external sources and shortlist
+        run: python scripts/validate_external_skills.py
+      - name: Exercise candidate routing without installation
+        run: python scripts/search_external_skills.py --self-test
+      - name: Validate activated local skill adapters
+        run: python scripts/validate_loaded_adapters.py
+      - name: Validate existing 93 quarantined upstream skill snapshots
+        run: python scripts/validate_skill_vault.py
+      - name: Validate 109 supplementary skill snapshots and cross-archive deduplication
+        run: python scripts/validate_supplemental_skill_vault.py
+      - name: Check search for supplementary skill candidates
+        run: python scripts/search_skill_vault.py --self-test

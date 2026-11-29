@@ -1,0 +1,24 @@
+name: Knowledge registry QA
+on:
+  pull_request:
+    paths:
+      - 'AGENTS.md'
+      - 'docs/**'
+      - 'skills/**'
+      - '.agents/skills/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/knowledge-qa.yml'
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run registry checks
+        run: python3 scripts/validate_kb.py
+      - name: Run routing behavior tests
+        run: python3 -m unittest discover -s tests -v
