@@ -1,508 +1,1046 @@
 {
-  "schema_version": "audit-1",
+  "schema_version": "audit-2",
   "source_registry_review_date": "2026-11-28",
-  "meaning": "Инвентаризация зарегистрированных инструкций, не подтверждение установленного runtime. В этой версии три уровня покрытия: full_text, sanitized_summary, index_only.",
+  "meaning": "Инвентаризация инструкций. full_text: полный текст; sanitized_text: текст с исключёнными частными деталями; index_only: текст не опубликован. Сохранены маршрутизация и зависимости; частные триггеры и runtime_note исключены. Не подтверждение установленного runtime.",
   "skills": [
     {
       "id": "audio-transcribe",
+      "path": "skills/audio-transcribe/SKILL.md",
       "topic": "speech",
+      "triggers": [
+        "аудио",
+        "транскрипция",
+        "звонок",
+        "голос"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "bitrix-crm-comments",
+      "path": "skills/bitrix-crm-comments/SKILL.md",
       "topic": "crm",
+      "triggers": [
+        "битрикс",
+        "CRM",
+        "лид",
+        "сделка",
+        "комментарий",
+        "сделку в битрикс",
+        "лиды в битрикс"
+      ],
       "requires": [
         "human-writing"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "cad-dims",
+      "path": "skills/cad-dims/SKILL.md",
       "topic": "cad",
+      "triggers": [
+        "чертеж",
+        "размеры",
+        "DWG",
+        "DXF",
+        "КОМПАС",
+        "STEP"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/cad-dims/SKILL.md"
     },
     {
       "id": "client-server-archive",
+      "path": "skills/client-server-archive/SKILL.md",
       "topic": "projects",
+      "triggers": [
+        "папка клиента",
+        "сохранение КП",
+        "архив клиента"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "cn",
+      "path": "skills/cn/SKILL.md",
       "topic": "commercial",
+      "triggers": [
+        "расчет КП",
+        "валюта",
+        "НДС",
+        "наценка",
+        "расчет и кп",
+        "расчет в excel",
+        "расчет для кп",
+        "пересчитай стоимость",
+        "калькуляция кп"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "index_only",
+      "declared_name": "Калькуляции КП CN"
     },
     {
       "id": "doc-to-markdown",
+      "path": "skills/doc-to-markdown/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "извлечь текст",
+        "docx",
+        "pdf",
+        "pptx"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/doc-to-markdown/SKILL.md"
     },
     {
       "id": "doc-translate-inplace",
+      "path": "skills/doc-translate-inplace/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "перевод документа",
+        "верстка",
+        "форматирование"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "html-robocell-customer-cad",
+      "path": "skills/html-robocell-customer-cad/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "HTML ячейка CAD",
+        "изделие клиента"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "html-robocell-first-pass",
+      "path": "skills/html-robocell-first-pass/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "HTML ячейка",
+        "цифровой двойник",
+        "three.js робот",
+        "html ячейку",
+        "html робоячейка",
+        "html робоячейку"
+      ],
       "requires": [
         "welding-knowledge-base",
         "robocell-engineering-core"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "html-robocell-layout",
+      "path": "skills/html-robocell-layout/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "компоновка ячейки",
+        "dual workstation",
+        "двумя кантователями",
+        "два кантователя",
+        "две зоны сварки"
+      ],
       "requires": [
         "html-robocell-first-pass"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "html-robocell-safety-estop",
+      "path": "skills/html-robocell-safety-estop/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "аварийный останов",
+        "E-stop"
+      ],
       "requires": [
         "html-robocell-first-pass"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "html-robocell-visual",
+      "path": "skills/html-robocell-visual/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "визуал ячейки",
+        "3d-робот"
+      ],
       "requires": [
         "html-robocell-first-pass"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "html3d-concept-qa",
+      "path": "skills/html3d-concept-qa/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "проверка html3d",
+        "webgl"
+      ],
       "requires": [
         "html-robocell-first-pass"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "human-writing",
+      "path": "skills/human-writing/SKILL.md",
       "topic": "communication",
+      "triggers": [
+        "CRM текст",
+        "письмо",
+        "ответ клиенту",
+        "КП текст"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/human-writing/SKILL.md"
     },
     {
       "id": "kp-pptx-build",
+      "path": "skills/kp-pptx-build/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "коммерческое предложение pptx",
+        "презентация КП",
+        "КП в PPTX",
+        "ТКП в PowerPoint",
+        "КП в PowerPoint",
+        "презентации КП",
+        "шаблон КП pptx",
+        "кп на роботизированную ячейку",
+        "кп по роботизированной ячейке",
+        "кп для роботизированной ячейки",
+        "кп по робоячейке",
+        "кп на робоячейку",
+        "кп на роботизированный комплекс",
+        "сделай кп",
+        "подготовь кп",
+        "кп на",
+        "кп для",
+        "расчет и кп",
+        "коммерческое предложение"
+      ],
       "requires": [
         "office-render-qa",
         "kp-task-statement",
         "kp-customer-logo",
         "kp-editorial-design"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "office-render-qa",
+      "path": "skills/office-render-qa/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "проверка PDF",
+        "проверка PPTX",
+        "просмотр страниц"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/office-render-qa/SKILL.md"
     },
     {
       "id": "pptx-inspect",
+      "path": "skills/pptx-inspect/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "изучить pptx",
+        "слайды"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/pptx-inspect/SKILL.md"
     },
     {
       "id": "price-list-normalize",
+      "path": "skills/price-list-normalize/SKILL.md",
       "topic": "commercial",
+      "triggers": [
+        "прайс",
+        "квотации",
+        "счета поставщиков"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "robocell-cost-path",
+      "path": "skills/robocell-cost-path/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "дешевый путь робота",
+        "позиционер или трек"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "sharepoint-public-fetch",
+      "path": "skills/sharepoint-public-fetch/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "публичный SharePoint",
+        "OneDrive ссылка"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "siegmund-robocell-fixturing",
+      "path": "skills/siegmund-robocell-fixturing/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "Siegmund",
+        "оснастка"
+      ],
       "requires": [
         "html-robocell-first-pass"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "video-contact-sheets",
+      "path": "skills/video-contact-sheets/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "просмотр видео",
+        "таймкоды",
+        "контакт-лист"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/video-contact-sheets/SKILL.md"
     },
     {
       "id": "welding-knowledge-base",
+      "path": "skills/welding-knowledge-base/SKILL.md",
       "topic": "welding",
+      "triggers": [
+        "сварка",
+        "WPS",
+        "катет шва",
+        "робосварка"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "photorealism-qa",
+      "path": ".agents/skills/photorealism-qa/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "фотореализм",
+        "фото",
+        "люди",
+        "животные"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../.agents/skills/photorealism-qa/SKILL.md"
     },
     {
       "id": "visual-acceptance-gate",
+      "path": ".agents/skills/visual-acceptance-gate/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "дизайн",
+        "анимация",
+        "сайт",
+        "готовый визуал"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/visual-acceptance-gate/AUDIT-SUMMARY.md"
+      "status": "active",
+      "origin": "existing",
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../.agents/skills/visual-acceptance-gate/SKILL.md"
     },
     {
       "id": "wow-art-direction-gate",
+      "path": ".agents/skills/wow-art-direction-gate/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "вау",
+        "WOW",
+        "премиальный дизайн сайта",
+        "арт-дирекшн сайта",
+        "концепт портфолио"
+      ],
       "requires": [
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "existing",
       "audit_coverage": "index_only"
     },
     {
       "id": "kuka-sim-native-cell",
+      "path": "skills/kuka-sim-native-cell/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "KUKA Sim Pro",
+        "VCMX",
+        "eCatalog",
+        "позиционер KUKA"
+      ],
       "requires": [
         "welding-knowledge-base",
         "robocell-engineering-core"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "cad-format-fidelity",
+      "path": "skills/cad-format-fidelity/SKILL.md",
       "topic": "cad",
+      "triggers": [
+        "конвертация CAD",
+        "STEP",
+        "STP",
+        "КОМПАС",
+        "M3D"
+      ],
       "requires": [
         "cad-dims"
       ],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "2026-11-19-audit",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/cad-format-fidelity/SKILL.md"
     },
     {
       "id": "software-release-acceptance",
+      "path": "skills/software-release-acceptance/SKILL.md",
       "topic": "software",
+      "triggers": [
+        "Windows приложение",
+        "EXE",
+        "APK",
+        "macOS",
+        "PDF viewer",
+        "STEP-Lite"
+      ],
       "requires": [
         "project-security-audit"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "full_text",
       "audit_path": "../skills/software-release-acceptance/SKILL.md"
     },
     {
       "id": "engineering-calculation-review",
+      "path": "skills/engineering-calculation-review/SKILL.md",
       "topic": "engineering",
+      "triggers": [
+        "инженерный расчет",
+        "производительность",
+        "момент редуктора",
+        "нагрузка",
+        "рассчитай производительность",
+        "расчет производительности",
+        "расчет в excel"
+      ],
       "requires": [],
-      "status_in_source": "active",
-      "audit_coverage": "full_text",
+      "status": "active",
+      "origin": "2026-11-19-audit",
+      "audit_coverage": "sanitized_text",
       "audit_path": "../skills/engineering-calculation-review/SKILL.md"
     },
     {
       "id": "evidence-first-research",
+      "path": "skills/evidence-first-research/SKILL.md",
       "topic": "research",
+      "triggers": [
+        "поиск производителей",
+        "оборудование",
+        "проверить информацию",
+        "источник"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "full_text",
       "audit_path": "../skills/evidence-first-research/SKILL.md"
     },
     {
       "id": "design-portfolio-selection",
+      "path": "skills/design-portfolio-selection/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "портфолио дизайна",
+        "визитка",
+        "упаковка",
+        "этикетка",
+        "логотип",
+        "визитк",
+        "упаковк",
+        "этикетк",
+        "тюбик",
+        "дизайн постера",
+        "дизайн логотипа",
+        "макет буклета"
+      ],
       "requires": [
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "product-card-infographic",
+      "path": "skills/product-card-infographic/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "Wildberries",
+        "инфографика товара",
+        "карточка товара",
+        "предметные врезки",
+        "мини-рендеры товара",
+        "разнообразие инфографики",
+        "анти-нейросетевой визуал",
+        "первый слайд карточки",
+        "карточку товара",
+        "карточки товара",
+        "картинок товара",
+        "изображений товара",
+        "карточка для wb"
+      ],
       "requires": [
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "responsive-animation-acceptance",
+      "path": "skills/responsive-animation-acceptance/SKILL.md",
       "topic": "web",
+      "triggers": [
+        "анимированный сайт",
+        "мобильные анимации",
+        "лендинг",
+        "дизайн сайта портфолио",
+        "анимация сайта"
+      ],
       "requires": [
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "website-archive-recovery",
+      "path": "skills/website-archive-recovery/SKILL.md",
       "topic": "web",
+      "triggers": [
+        "восстановление сайта",
+        "Wayback",
+        "зеркало сайта"
+      ],
       "requires": [
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "mechanical-test-rig-qa",
+      "path": "skills/mechanical-test-rig-qa/SKILL.md",
       "topic": "engineering",
+      "triggers": [
+        "испытательный стенд",
+        "гидроцилиндр",
+        "ролики",
+        "нагрузочный стенд"
+      ],
       "requires": [
         "engineering-calculation-review"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "genealogy-source-triangulation",
+      "path": "skills/genealogy-source-triangulation/SKILL.md",
       "topic": "research",
+      "triggers": [
+        "генеалогия",
+        "родословная",
+        "архив родственники"
+      ],
       "requires": [
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "supplier-quotation-brief",
+      "path": "skills/supplier-quotation-brief/SKILL.md",
       "topic": "commercial",
+      "triggers": [
+        "запрос поставщику",
+        "китайский поставщик",
+        "лазерный станок",
+        "RFQ"
+      ],
       "requires": [
         "evidence-first-research",
         "human-writing"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "contract-payment-audit",
+      "path": "skills/contract-payment-audit/SKILL.md",
       "topic": "contracts",
+      "triggers": [
+        "договор",
+        "контракт",
+        "оплата",
+        "НДС",
+        "УПД",
+        "223-ФЗ",
+        "протокол разногласий"
+      ],
       "requires": [
         "engineering-calculation-review"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "industrial-vision-qualification",
+      "path": "skills/industrial-vision-qualification/SKILL.md",
       "topic": "welding",
+      "triggers": [
+        "сканер 3D",
+        "датчик шва",
+        "seam tracking",
+        "лазерный профилометр",
+        "сварочное зрение"
+      ],
       "requires": [
         "evidence-first-research",
         "welding-knowledge-base"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-audit",
       "audit_coverage": "index_only"
     },
     {
       "id": "external-skill-discovery",
+      "path": "skills/external-skill-discovery/SKILL.md",
       "topic": "knowledge",
+      "triggers": [
+        "поиск навыков",
+        "готовые скиллы",
+        "Agent Skills",
+        "база навыков",
+        "установка скилла",
+        "расширение навыков",
+        "поиск skill.md",
+        "проверь навыки",
+        "аудит навыков",
+        "проверка навыков"
+      ],
       "requires": [
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-upstream-research",
       "audit_coverage": "full_text",
       "audit_path": "../skills/external-skill-discovery/SKILL.md"
     },
     {
       "id": "release-evidence-gate",
+      "path": "skills/release-evidence-gate/SKILL.md",
       "topic": "quality",
+      "triggers": [
+        "готово",
+        "проверка готовности",
+        "после исправления",
+        "PASS",
+        "release evidence"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/release-evidence-gate/SKILL.md"
     },
     {
       "id": "bug-root-cause-debugging",
+      "path": "skills/bug-root-cause-debugging/SKILL.md",
       "topic": "software",
+      "triggers": [
+        "вылетает",
+        "падает при загрузке",
+        "ошибка",
+        "отладка",
+        "первопричина"
+      ],
       "requires": [
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/bug-root-cause-debugging/SKILL.md"
     },
     {
       "id": "external-skill-threat-review",
+      "path": "skills/external-skill-threat-review/SKILL.md",
       "topic": "knowledge",
+      "triggers": [
+        "проверить скилл",
+        "безопасность скилла",
+        "вредоносный навык",
+        "skill scanner"
+      ],
       "requires": [
         "external-skill-discovery"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/external-skill-threat-review/SKILL.md"
     },
     {
       "id": "cad-deterministic-validator",
+      "path": "skills/cad-deterministic-validator/SKILL.md",
       "topic": "cad",
+      "triggers": [
+        "проверка столкновений",
+        "достижимость шва",
+        "CAD валидация",
+        "зазор",
+        "измерить точно"
+      ],
       "requires": [
         "cad-format-fidelity",
         "engineering-calculation-review"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "cad-brep-mesh-health",
+      "path": "skills/cad-brep-mesh-health/SKILL.md",
       "topic": "cad",
+      "triggers": [
+        "B-Rep",
+        "меш",
+        "STL",
+        "невалидная модель",
+        "открытая оболочка"
+      ],
       "requires": [
         "cad-format-fidelity",
         "cad-dims"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "freecad-headless-workflow",
+      "path": "skills/freecad-headless-workflow/SKILL.md",
       "topic": "cad",
+      "triggers": [
+        "FreeCAD",
+        "без GUI",
+        "макрос FreeCAD",
+        "создание STEP",
+        "генератор 3д"
+      ],
       "requires": [
         "cad-brep-mesh-health",
         "cad-deterministic-validator"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "parametric-geometry-guardrails",
+      "path": "skills/parametric-geometry-guardrails/SKILL.md",
       "topic": "cad",
+      "triggers": [
+        "параметрическая модель",
+        "изменяемая высота",
+        "изменяемые габариты",
+        "конфигуратор",
+        "радиус"
+      ],
       "requires": [
         "cad-deterministic-validator"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "windows-winui-validation",
+      "path": "skills/windows-winui-validation/SKILL.md",
       "topic": "software",
+      "triggers": [
+        "WinUI",
+        "Windows App SDK",
+        "PDF viewer",
+        "EXE",
+        "нативное приложение",
+        "просмотрщик step",
+        "просмотрщик pdf"
+      ],
       "requires": [
         "software-release-acceptance",
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "browser-journey-qa",
+      "path": "skills/browser-journey-qa/SKILL.md",
       "topic": "web",
+      "triggers": [
+        "browser testing",
+        "Playwright",
+        "проверка сайта",
+        "сайт не работает",
+        "форма в браузере"
+      ],
       "requires": [
         "release-evidence-gate",
         "responsive-animation-acceptance"
       ],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/browser-journey-qa/SKILL.md"
     },
     {
       "id": "webgl-water-motion-qa",
+      "path": "skills/webgl-water-motion-qa/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "море",
+        "мелководье",
+        "подводная сцена",
+        "водные блики",
+        "каустика",
+        "WebGL вода"
+      ],
       "requires": [
         "responsive-animation-acceptance",
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "web-animation-performance-loop",
+      "path": "skills/web-animation-performance-loop/SKILL.md",
       "topic": "web",
+      "triggers": [
+        "лагает анимация",
+        "FPS",
+        "долгая загрузка",
+        "WebGL память",
+        "анимация тормозит"
+      ],
       "requires": [
         "responsive-animation-acceptance",
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "design-evidence-critique",
+      "path": "skills/design-evidence-critique/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "оценка дизайна",
+        "нейрослоп",
+        "проверка визуала",
+        "типографика",
+        "проверить макет"
+      ],
       "requires": [
         "visual-acceptance-gate",
         "design-portfolio-selection"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "b2b-evidence-outreach",
+      "path": "skills/b2b-evidence-outreach/SKILL.md",
       "topic": "commercial",
+      "triggers": [
+        "B2B письмо",
+        "проспект",
+        "возражения клиента",
+        "follow-up клиент",
+        "поиск лидов"
+      ],
       "requires": [
         "human-writing",
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "customer-business-case",
+      "path": "skills/customer-business-case/SKILL.md",
       "topic": "commercial",
+      "triggers": [
+        "бизнес кейс",
+        "окупаемость роботизации",
+        "ROI",
+        "CAPEX",
+        "обоснование автоматизации"
+      ],
       "requires": [
         "engineering-calculation-review",
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "visual-concept-production",
+      "path": "skills/visual-concept-production/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "арт концепция",
+        "упаковка дизайн",
+        "плакат дизайн",
+        "брендинг",
+        "визуальная концепция"
+      ],
       "requires": [
         "design-portfolio-selection",
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-19-reviewed-upstream-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "prompt-iteration-engine",
+      "path": "skills/prompt-iteration-engine/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "итеративная генерация",
+        "повторная генерация",
+        "самопроверка промптов",
+        "перегенерировать после ошибки",
+        "Prompt Iteration Engine"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-20-marketplace",
       "audit_coverage": "full_text",
       "audit_path": "../skills/prompt-iteration-engine/SKILL.md"
     },
     {
       "id": "marketplace-cover-qa",
+      "path": "skills/marketplace-cover-qa/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "20 карточек маркетплейса",
+        "20 первых картинок",
+        "портфолио товарной инфографики",
+        "отбраковывать товарные карточки",
+        "повторно генерировать пока не наберешь",
+        "первые картинки для Wildberries",
+        "отбраковка карточек маркетплейса",
+        "20 карточек с проверкой",
+        "дизайн без повторяющихся плашек",
+        "торговые карточки с фотографиями людей"
+      ],
       "requires": [
         "prompt-iteration-engine",
         "product-card-infographic",
@@ -511,12 +1049,21 @@
         "visual-acceptance-gate",
         "wow-art-direction-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-20-marketplace",
       "audit_coverage": "index_only"
     },
     {
       "id": "kp-task-statement",
+      "path": "skills/kp-task-statement/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "постановка задачи",
+        "постановка задачи для КП",
+        "исходные данные для ТКП",
+        "подготовка чертежей для КП",
+        "визуализация изделий для КП"
+      ],
       "requires": [
         "cad-dims",
         "cad-format-fidelity",
@@ -524,251 +1071,507 @@
         "office-render-qa",
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-user-request",
       "audit_coverage": "index_only"
     },
     {
       "id": "kp-customer-logo",
+      "path": "skills/kp-customer-logo/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "логотип заказчика",
+        "логотип клиента для КП",
+        "изолировать логотип",
+        "логотип на титул КП"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-user-request",
       "audit_coverage": "index_only"
     },
     {
       "id": "character-product-continuity",
+      "path": "skills/character-product-continuity/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "тот же персонаж",
+        "сохранить персонажа",
+        "идентичность товара",
+        "сохранить внешность",
+        "character consistency",
+        "серия изображений товара",
+        "серия фотографий товара"
+      ],
       "requires": [
         "photorealism-qa",
         "prompt-iteration-engine"
       ],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "2026-11-25-free-visual-production-guidance",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/character-product-continuity/SKILL.md"
     },
     {
       "id": "controlled-photography",
+      "path": "skills/controlled-photography/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "фотореализм",
+        "фотосъемка",
+        "зеркальное отражение",
+        "управляемая генерация",
+        "ComfyUI"
+      ],
       "requires": [
         "photorealism-qa",
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "2026-11-25-free-visual-production-guidance",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/controlled-photography/SKILL.md"
     },
     {
       "id": "layered-infographic-production",
+      "path": "skills/layered-infographic-production/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "инфографика",
+        "карточки маркетплейса",
+        "AntV Infographic"
+      ],
       "requires": [
         "product-card-infographic",
         "visual-acceptance-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-free-visual-production-guidance",
       "audit_coverage": "index_only"
     },
     {
       "id": "video-continuity-production",
+      "path": "skills/video-continuity-production/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "непрерывность видео",
+        "мультишот",
+        "видео с персонажем",
+        "анимация персонажа",
+        "image-to-video"
+      ],
       "requires": [
         "character-product-continuity",
         "video-contact-sheets"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-free-visual-production-guidance",
       "audit_coverage": "index_only"
     },
     {
       "id": "kp-editorial-design",
+      "path": "skills/kp-editorial-design/SKILL.md",
       "topic": "documents",
+      "triggers": [
+        "дизайн КП",
+        "красивая презентация",
+        "редизайн КП",
+        "улучшить верстку КП",
+        "арт-дирекшн КП",
+        "сравнение презентаций"
+      ],
       "requires": [
         "pptx-inspect",
         "office-render-qa"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-kp-design-regression",
       "audit_coverage": "index_only"
     },
     {
       "id": "project-security-audit",
+      "path": "skills/project-security-audit/SKILL.md",
       "topic": "security",
+      "triggers": [
+        "аудит безопасности",
+        "проверить уязвимости",
+        "vulnerability scanner",
+        "security audit",
+        "безопасность MCP",
+        "безопасность ИИ агента",
+        "prompt injection",
+        "аудит GitHub Actions",
+        "безопасность API",
+        "security review"
+      ],
       "requires": [
         "external-skill-threat-review",
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-vulnerability-scanner-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/project-security-audit/SKILL.md"
     },
     {
       "id": "robocell-engineering-core",
+      "path": "skills/robocell-engineering-core/SKILL.md",
       "topic": "robocell",
+      "triggers": [
+        "кинематика робота",
+        "траектория робота",
+        "коллизии робота",
+        "обратная кинематика",
+        "сварочная траектория",
+        "расчет цикла робоячейки",
+        "библиотека 3D моделей оборудования"
+      ],
       "requires": [
         "cad-deterministic-validator",
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-25-robocell-core",
       "audit_coverage": "index_only"
     },
     {
       "id": "realism",
+      "path": "skills/realism/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "реализм",
+        "фотореализм",
+        "реалистичное фото",
+        "фотография",
+        "фото людей",
+        "предметная съемка",
+        "реалистичная обстановка",
+        "реалистичный интерьер",
+        "естественная внешность",
+        "физика отражений",
+        "нейросетевой глянец",
+        "photorealism"
+      ],
       "requires": [
         "controlled-photography"
       ],
-      "status_in_source": "active",
-      "audit_coverage": "index_only"
+      "status": "active",
+      "origin": "2026-11-25-user-approved-realism-routing",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/realism/SKILL.md"
     },
     {
       "id": "local-agent-runtime",
+      "path": "skills/local-agent-runtime/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "локальный агент",
+        "локального агента",
+        "Ollama",
+        "llama.cpp",
+        "гибридный RAG",
+        "маршрутизация моделей",
+        "MCP сервер",
+        "n8n"
+      ],
       "requires": [
         "project-security-audit"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-27-ai-curriculum-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "requirements-traceability",
+      "path": "skills/requirements-traceability/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "трассировка требований",
+        "traceability matrix",
+        "матрица требований"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-26-original-spec-method-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/requirements-traceability/SKILL.md"
     },
     {
       "id": "decision-keeper",
+      "path": "skills/decision-keeper/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "реестр решений",
+        "decision keeper",
+        "условия пересмотра решения"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-26-original-spec-method-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/decision-keeper/SKILL.md"
     },
     {
       "id": "requirements-critic",
+      "path": "skills/requirements-critic/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "критик требований",
+        "проверка полноты тз",
+        "противоречия в требованиях",
+        "requirements critic"
+      ],
       "requires": [
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-26-original-spec-method-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/requirements-critic/SKILL.md"
     },
     {
       "id": "spec-driven-execution",
+      "path": "skills/spec-driven-execution/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "спецификация сложной задачи",
+        "spec driven",
+        "разработать тз",
+        "локальный агент битрикс",
+        "архитектура автоматизации"
+      ],
       "requires": [
         "requirements-traceability",
         "requirements-critic",
         "decision-keeper",
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-26-original-spec-method-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/spec-driven-execution/SKILL.md"
     },
     {
       "id": "local-model-evaluation",
+      "path": "skills/local-model-evaluation/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "тестирование локальной модели",
+        "eval qwen",
+        "оценка локального агента",
+        "сравнение локальных моделей",
+        "promptfoo"
+      ],
       "requires": [
         "release-evidence-gate"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-26-original-spec-method-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/local-model-evaluation/SKILL.md"
     },
     {
       "id": "agent-workflow-gates",
+      "path": "skills/agent-workflow-gates/SKILL.md",
       "topic": "workflow",
+      "triggers": [
+        "машинные гейты",
+        "гейты агента",
+        "оркестрация n8n",
+        "agent workflow gates",
+        "проверка этапов агента"
+      ],
       "requires": [
         "spec-driven-execution",
         "project-security-audit"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-26-original-spec-method-adaptation",
       "audit_coverage": "full_text",
       "audit_path": "../skills/agent-workflow-gates/SKILL.md"
     },
     {
       "id": "commercial-site-audit",
+      "path": "skills/commercial-site-audit/SKILL.md",
       "topic": "web",
+      "triggers": [
+        "маркетинговый аудит сайта",
+        "аудит сайта для продаж",
+        "конверсия сайта",
+        "проверить продающую страницу"
+      ],
       "requires": [
         "evidence-first-research"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-27-aiu-analysis",
       "audit_coverage": "index_only"
     },
     {
       "id": "data-redaction-preflight",
+      "path": "skills/data-redaction-preflight/SKILL.md",
       "topic": "privacy",
+      "triggers": [
+        "обезличить перед загрузкой",
+        "маскировка данных перед ИИ",
+        "удаление чувствительных данных",
+        "подготовить документ к внешней передаче"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-27-aiu-analysis",
       "audit_coverage": "full_text",
       "audit_path": "../skills/data-redaction-preflight/SKILL.md"
     },
     {
       "id": "design-direction-contract",
+      "path": "skills/design-direction-contract/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "дизайн-направление по референсам",
+        "дизайн-контракт",
+        "сделать в таком духе",
+        "handoff для дизайна"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-27-deft-review",
       "audit_coverage": "index_only"
     },
     {
       "id": "design-correction-capture",
+      "path": "skills/design-correction-capture/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "сохранить правки дизайна",
+        "зафиксировать правила дизайна проекта",
+        "повторяющиеся правки интерфейса"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-27-deft-review",
       "audit_coverage": "index_only"
     },
     {
       "id": "web-ui-quality-audit",
+      "path": "skills/web-ui-quality-audit/SKILL.md",
       "topic": "web",
+      "triggers": [
+        "технический аудит веб-интерфейса",
+        "аудит исходников сайта",
+        "доступность и адаптивность сайта",
+        "ревью кода интерфейса"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-27-deft-review",
       "audit_coverage": "index_only"
     },
     {
       "id": "sales-call-analysis",
+      "path": "skills/sales-call-analysis/SKILL.md",
       "topic": "speech",
+      "triggers": [
+        "анализ звонка клиента",
+        "разбор переговоров",
+        "что сказал клиент",
+        "требования из звонка",
+        "обратная связь по звонку"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-28-aiu-summary-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "transcript-to-content",
+      "path": "skills/transcript-to-content/SKILL.md",
       "topic": "content",
+      "triggers": [
+        "контент из расшифровки",
+        "пост из аудио",
+        "статья из транскрипта",
+        "описание видео и таймкоды",
+        "контент-план из ответов эксперта"
+      ],
       "requires": [
         "human-writing"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-28-aiu-summary-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "customer-case-study",
+      "path": "skills/customer-case-study/SKILL.md",
       "topic": "commercial",
+      "triggers": [
+        "кейс клиента",
+        "кейс внедрения",
+        "описать результат проекта",
+        "история проекта клиента"
+      ],
       "requires": [
         "human-writing"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-28-aiu-summary-adaptation",
       "audit_coverage": "index_only"
     },
     {
       "id": "ai-vendor-contract-review",
+      "path": "skills/ai-vendor-contract-review/SKILL.md",
       "topic": "contracts",
+      "triggers": [
+        "договор AI-сервиса",
+        "условия AI-поставщика",
+        "проверить договор ИИ-сервиса",
+        "DPA AI-провайдера",
+        "обучение на данных API"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-28-aiu-anthropic-review",
       "audit_coverage": "index_only"
     },
     {
       "id": "mechanism-visual-explainer",
+      "path": "skills/mechanism-visual-explainer/SKILL.md",
       "topic": "visual",
+      "triggers": [
+        "объяснить принцип работы анимацией",
+        "визуализация механизма",
+        "анимация рабочего цикла",
+        "показать механизм в 3D"
+      ],
       "requires": [],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-28-deft-review",
       "audit_coverage": "index_only"
     },
     {
       "id": "browser-game-production",
+      "path": "skills/browser-game-production/SKILL.md",
       "topic": "game",
+      "triggers": [
+        "разработка игр",
+        "создать игру",
+        "сделать игру",
+        "браузерная игра",
+        "мини-игра",
+        "3D игра",
+        "игровой прототип",
+        "OpenGame",
+        "playable ad",
+        "игровой геймплей"
+      ],
       "requires": [
         "browser-journey-qa",
         "release-evidence-gate",
         "project-security-audit"
       ],
-      "status_in_source": "active",
+      "status": "active",
+      "origin": "2026-11-29-opengame-review",
       "audit_coverage": "index_only"
     }
   ]
