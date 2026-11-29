@@ -1,0 +1,775 @@
+{
+  "schema_version": "audit-1",
+  "source_registry_review_date": "2026-11-28",
+  "meaning": "Инвентаризация зарегистрированных инструкций, не подтверждение установленного runtime. В этой версии три уровня покрытия: full_text, sanitized_summary, index_only.",
+  "skills": [
+    {
+      "id": "audio-transcribe",
+      "topic": "speech",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "bitrix-crm-comments",
+      "topic": "crm",
+      "requires": [
+        "human-writing"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "cad-dims",
+      "topic": "cad",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "client-server-archive",
+      "topic": "projects",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "cn",
+      "topic": "commercial",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "doc-to-markdown",
+      "topic": "documents",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "doc-translate-inplace",
+      "topic": "documents",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "html-robocell-customer-cad",
+      "topic": "robocell",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "html-robocell-first-pass",
+      "topic": "robocell",
+      "requires": [
+        "welding-knowledge-base",
+        "robocell-engineering-core"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "html-robocell-layout",
+      "topic": "robocell",
+      "requires": [
+        "html-robocell-first-pass"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "html-robocell-safety-estop",
+      "topic": "robocell",
+      "requires": [
+        "html-robocell-first-pass"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "html-robocell-visual",
+      "topic": "robocell",
+      "requires": [
+        "html-robocell-first-pass"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "html3d-concept-qa",
+      "topic": "robocell",
+      "requires": [
+        "html-robocell-first-pass"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "human-writing",
+      "topic": "communication",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "kp-pptx-build",
+      "topic": "documents",
+      "requires": [
+        "office-render-qa",
+        "kp-task-statement",
+        "kp-customer-logo",
+        "kp-editorial-design"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "office-render-qa",
+      "topic": "documents",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "pptx-inspect",
+      "topic": "documents",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "price-list-normalize",
+      "topic": "commercial",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "robocell-cost-path",
+      "topic": "robocell",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "sharepoint-public-fetch",
+      "topic": "documents",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "siegmund-robocell-fixturing",
+      "topic": "robocell",
+      "requires": [
+        "html-robocell-first-pass"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "video-contact-sheets",
+      "topic": "visual",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "welding-knowledge-base",
+      "topic": "welding",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "photorealism-qa",
+      "topic": "visual",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "visual-acceptance-gate",
+      "topic": "visual",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/visual-acceptance-gate/AUDIT-SUMMARY.md"
+    },
+    {
+      "id": "wow-art-direction-gate",
+      "topic": "visual",
+      "requires": [
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "kuka-sim-native-cell",
+      "topic": "robocell",
+      "requires": [
+        "welding-knowledge-base",
+        "robocell-engineering-core"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "cad-format-fidelity",
+      "topic": "cad",
+      "requires": [
+        "cad-dims"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "software-release-acceptance",
+      "topic": "software",
+      "requires": [
+        "project-security-audit"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/software-release-acceptance/SKILL.md"
+    },
+    {
+      "id": "engineering-calculation-review",
+      "topic": "engineering",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/engineering-calculation-review/SKILL.md"
+    },
+    {
+      "id": "evidence-first-research",
+      "topic": "research",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/evidence-first-research/SKILL.md"
+    },
+    {
+      "id": "design-portfolio-selection",
+      "topic": "visual",
+      "requires": [
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "product-card-infographic",
+      "topic": "visual",
+      "requires": [
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "responsive-animation-acceptance",
+      "topic": "web",
+      "requires": [
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "website-archive-recovery",
+      "topic": "web",
+      "requires": [
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "mechanical-test-rig-qa",
+      "topic": "engineering",
+      "requires": [
+        "engineering-calculation-review"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "genealogy-source-triangulation",
+      "topic": "research",
+      "requires": [
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "supplier-quotation-brief",
+      "topic": "commercial",
+      "requires": [
+        "evidence-first-research",
+        "human-writing"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "contract-payment-audit",
+      "topic": "contracts",
+      "requires": [
+        "engineering-calculation-review"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "industrial-vision-qualification",
+      "topic": "welding",
+      "requires": [
+        "evidence-first-research",
+        "welding-knowledge-base"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "external-skill-discovery",
+      "topic": "knowledge",
+      "requires": [
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/external-skill-discovery/SKILL.md"
+    },
+    {
+      "id": "release-evidence-gate",
+      "topic": "quality",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/release-evidence-gate/SKILL.md"
+    },
+    {
+      "id": "bug-root-cause-debugging",
+      "topic": "software",
+      "requires": [
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "external-skill-threat-review",
+      "topic": "knowledge",
+      "requires": [
+        "external-skill-discovery"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/external-skill-threat-review/SKILL.md"
+    },
+    {
+      "id": "cad-deterministic-validator",
+      "topic": "cad",
+      "requires": [
+        "cad-format-fidelity",
+        "engineering-calculation-review"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "cad-brep-mesh-health",
+      "topic": "cad",
+      "requires": [
+        "cad-format-fidelity",
+        "cad-dims"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "freecad-headless-workflow",
+      "topic": "cad",
+      "requires": [
+        "cad-brep-mesh-health",
+        "cad-deterministic-validator"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "parametric-geometry-guardrails",
+      "topic": "cad",
+      "requires": [
+        "cad-deterministic-validator"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "windows-winui-validation",
+      "topic": "software",
+      "requires": [
+        "software-release-acceptance",
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "browser-journey-qa",
+      "topic": "web",
+      "requires": [
+        "release-evidence-gate",
+        "responsive-animation-acceptance"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "webgl-water-motion-qa",
+      "topic": "visual",
+      "requires": [
+        "responsive-animation-acceptance",
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "web-animation-performance-loop",
+      "topic": "web",
+      "requires": [
+        "responsive-animation-acceptance",
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "design-evidence-critique",
+      "topic": "visual",
+      "requires": [
+        "visual-acceptance-gate",
+        "design-portfolio-selection"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "b2b-evidence-outreach",
+      "topic": "commercial",
+      "requires": [
+        "human-writing",
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "customer-business-case",
+      "topic": "commercial",
+      "requires": [
+        "engineering-calculation-review",
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "visual-concept-production",
+      "topic": "visual",
+      "requires": [
+        "design-portfolio-selection",
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "prompt-iteration-engine",
+      "topic": "workflow",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/prompt-iteration-engine/SKILL.md"
+    },
+    {
+      "id": "marketplace-cover-qa",
+      "topic": "visual",
+      "requires": [
+        "prompt-iteration-engine",
+        "product-card-infographic",
+        "design-portfolio-selection",
+        "photorealism-qa",
+        "visual-acceptance-gate",
+        "wow-art-direction-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "kp-task-statement",
+      "topic": "documents",
+      "requires": [
+        "cad-dims",
+        "cad-format-fidelity",
+        "human-writing",
+        "office-render-qa",
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "kp-customer-logo",
+      "topic": "documents",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "character-product-continuity",
+      "topic": "visual",
+      "requires": [
+        "photorealism-qa",
+        "prompt-iteration-engine"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "controlled-photography",
+      "topic": "visual",
+      "requires": [
+        "photorealism-qa",
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "layered-infographic-production",
+      "topic": "visual",
+      "requires": [
+        "product-card-infographic",
+        "visual-acceptance-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "video-continuity-production",
+      "topic": "visual",
+      "requires": [
+        "character-product-continuity",
+        "video-contact-sheets"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "kp-editorial-design",
+      "topic": "documents",
+      "requires": [
+        "pptx-inspect",
+        "office-render-qa"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "project-security-audit",
+      "topic": "security",
+      "requires": [
+        "external-skill-threat-review",
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/project-security-audit/SKILL.md"
+    },
+    {
+      "id": "robocell-engineering-core",
+      "topic": "robocell",
+      "requires": [
+        "cad-deterministic-validator",
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "realism",
+      "topic": "visual",
+      "requires": [
+        "controlled-photography"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "local-agent-runtime",
+      "topic": "workflow",
+      "requires": [
+        "project-security-audit"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "requirements-traceability",
+      "topic": "workflow",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/requirements-traceability/SKILL.md"
+    },
+    {
+      "id": "decision-keeper",
+      "topic": "workflow",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/decision-keeper/SKILL.md"
+    },
+    {
+      "id": "requirements-critic",
+      "topic": "workflow",
+      "requires": [
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/requirements-critic/SKILL.md"
+    },
+    {
+      "id": "spec-driven-execution",
+      "topic": "workflow",
+      "requires": [
+        "requirements-traceability",
+        "requirements-critic",
+        "decision-keeper",
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/spec-driven-execution/SKILL.md"
+    },
+    {
+      "id": "local-model-evaluation",
+      "topic": "workflow",
+      "requires": [
+        "release-evidence-gate"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/local-model-evaluation/SKILL.md"
+    },
+    {
+      "id": "agent-workflow-gates",
+      "topic": "workflow",
+      "requires": [
+        "spec-driven-execution",
+        "project-security-audit"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/agent-workflow-gates/SKILL.md"
+    },
+    {
+      "id": "commercial-site-audit",
+      "topic": "web",
+      "requires": [
+        "evidence-first-research"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "data-redaction-preflight",
+      "topic": "privacy",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/data-redaction-preflight/SKILL.md"
+    },
+    {
+      "id": "design-direction-contract",
+      "topic": "visual",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "design-correction-capture",
+      "topic": "visual",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "web-ui-quality-audit",
+      "topic": "web",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "sales-call-analysis",
+      "topic": "speech",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "transcript-to-content",
+      "topic": "content",
+      "requires": [
+        "human-writing"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "customer-case-study",
+      "topic": "commercial",
+      "requires": [
+        "human-writing"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "ai-vendor-contract-review",
+      "topic": "contracts",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "mechanism-visual-explainer",
+      "topic": "visual",
+      "requires": [],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    },
+    {
+      "id": "browser-game-production",
+      "topic": "game",
+      "requires": [
+        "browser-journey-qa",
+        "release-evidence-gate",
+        "project-security-audit"
+      ],
+      "status_in_source": "active",
+      "audit_coverage": "index_only"
+    }
+  ]
+}
