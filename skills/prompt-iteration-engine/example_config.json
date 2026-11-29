@@ -1,0 +1,24 @@
+{
+  "task_id": "sample-design",
+  "initial_prompt": "Создай один концепт без текста на изображении.",
+  "work_dir": "./iterations/sample-design",
+  "file_extension": ".png",
+  "generator_cmd": [
+    "python",
+    "generator_adapter.py",
+    "--prompt",
+    "{prompt}",
+    "--out",
+    "{output}"
+  ],
+  "checker_cmd": [
+    "python",
+    "checker_adapter.py",
+    "--image",
+    "{output}"
+  ],
+  "target_score": 95,
+  "max_attempts": 5,
+  "timeout_seconds": 240,
+  "requires_human_review": true
+}

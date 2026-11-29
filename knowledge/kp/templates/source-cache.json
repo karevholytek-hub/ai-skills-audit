@@ -1,0 +1,67 @@
+{
+  "schema": "kp-facts-example-1",
+  "status": "EMPTY_TEMPLATE_NOT_A_QUOTE",
+  "project": null,
+  "version": null,
+  "approved_excel": {
+    "relative_path": null,
+    "sha256": null,
+    "sheet": null,
+    "freeze_date": null
+  },
+  "sources": [],
+  "facts": [
+    {
+      "id": null,
+      "role": null,
+      "name": null,
+      "quantity": null,
+      "unit": null,
+      "unit_or_line": null,
+      "input_value": null,
+      "input_currency": null,
+      "cost_value": null,
+      "cost_currency": null,
+      "client_value": null,
+      "client_currency": null,
+      "delivery_basis": null,
+      "fx": {
+        "direction": null,
+        "rate": null,
+        "date": null,
+        "provider": null,
+        "nominal": null,
+        "reserve_separate": null
+      },
+      "conversion_formula": null,
+      "source_formula": null,
+      "source_cached_value": null,
+      "option_variant": null,
+      "included_parent": null,
+      "selected_for_total": null,
+      "source_id": null,
+      "sheet": null,
+      "cell": null,
+      "page": null,
+      "confirmation_status": "UNKNOWN",
+      "uncertainty": null,
+      "input_vat_included": null,
+      "input_vat_rate": null,
+      "input_amount_scope": null,
+      "cost_vat_included": null,
+      "cost_vat_rate": null,
+      "cost_amount_scope": null,
+      "client_vat_included": null,
+      "client_vat_rate": null,
+      "client_amount_scope": null
+    }
+  ],
+  "client_release": {
+    "approved_fact_ids": [],
+    "contract_currency": null,
+    "vat_wording": null,
+    "rounding": null,
+    "selected_variant": null
+  },
+  "limitations": []
+}

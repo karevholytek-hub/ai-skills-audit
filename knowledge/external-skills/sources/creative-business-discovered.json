@@ -1,0 +1,3053 @@
+{
+  "schema_version": "1.0",
+  "recorded_on": "2026-11-19",
+  "status": "DISCOVERY_ONLY",
+  "warning": "Podo is primarily a directory of skill links; MengTo and Stripe may contain platform-specific scripts/dependencies. Never auto-install or trust tool instructions without review.",
+  "sources": [
+    {
+      "repository": "MengTo/Skills",
+      "origin": "independent",
+      "branch": "main",
+      "tree_sha": "375251afecfe7b6606505ce7ca0b2b966134b21f",
+      "skill_files": 195,
+      "canonical_unique_files": 195,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "podo/design-agent-skills",
+      "origin": "directory_mixed",
+      "branch": "main",
+      "tree_sha": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "skill_files": 171,
+      "canonical_unique_files": 171,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "stripe/ai",
+      "origin": "vendor",
+      "branch": "main",
+      "tree_sha": "801ec2174acd581f71f99cf8df5383063824a1bc",
+      "skill_files": 66,
+      "canonical_unique_files": 11,
+      "license_status": "NOT_REVIEWED"
+    }
+  ],
+  "items": [
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-cloth-material/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-cloth-material/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-construction-sequence/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-construction-sequence/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-falling-leaves/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-falling-leaves/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-four-seasons/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-four-seasons/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-harbour-water/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-harbour-water/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-high-poly-models/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-high-poly-models/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-high-resolution-textures/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-high-resolution-textures/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-metal-material/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-metal-material/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-modular-buildings/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-modular-buildings/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-orbit-inspect-demo/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-orbit-inspect-demo/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-paper-material/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-paper-material/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-retina-resolution/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-retina-resolution/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-sky-background/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-sky-background/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-sky-rays/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-sky-rays/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-survey-scan/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-survey-scan/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-ultra-realistic-water/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-ultra-realistic-water/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-underwater-god-rays/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-underwater-god-rays/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-virtual-tour/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-virtual-tour/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-wood-lighting-scorecard/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-wood-lighting-scorecard/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/3d-wood-material/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-wood-material/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/3d/relight-painted-surfaces/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/relight-painted-surfaces/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/article-prompts-to-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/article-prompts-to-skills/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/audit-reference-originality/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/audit-reference-originality/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/audit-verify-explain-grade-5/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/audit-verify-explain-grade-5/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/browser-video-recording/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/browser-video-recording/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/build-daily-inspiration-sites/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/build-daily-inspiration-sites/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/codex-gpt-image-2-5-flare/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/codex-gpt-image-2-5-flare/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/daily-ui-inspiration-capture/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/daily-ui-inspiration-capture/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/elevenlabs-tts/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/elevenlabs-tts/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/generate-reference-inspired-brand-worlds/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/generate-reference-inspired-brand-worlds/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/html-to-interaction-prompts/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/html-to-interaction-prompts/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/implement-fog-of-war/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/implement-fog-of-war/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/iterate-until-verified/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/iterate-until-verified/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/optimize-web-animations/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/optimize-web-animations/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/performance-profiling/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/performance-profiling/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/publish-project-to-github/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/publish-project-to-github/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/stitched-full-page-capture/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/stitched-full-page-capture/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/video-to-superprompt/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/video-to-superprompt/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/web-technique-to-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/web-technique-to-skill/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/write-like-meng-on-x/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/write-like-meng-on-x/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/codex/x-bookmark-quote-posts/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/codex/x-bookmark-quote-posts/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-combat/fire-smoke-skill-vfx/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/fire-smoke-skill-vfx/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-combat/game-dev-combat-animation/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/game-dev-combat-animation/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-combat/game-dev-combat-skill-polish/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/game-dev-combat-skill-polish/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-combat/ice-frost-skill-vfx/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/ice-frost-skill-vfx/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-combat/lightning-energy-skill-vfx/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/lightning-energy-skill-vfx/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-combat/water-crystal-skill-vfx/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/water-crystal-skill-vfx/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/author-game-levels/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/author-game-levels/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-game-audio-feedback/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-audio-feedback/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-game-camera-controls/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-camera-controls/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-game-changelog/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-changelog/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-game-inventory/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-inventory/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-game-map-editor/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-map-editor/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-game-monster-system/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-monster-system/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-hybrid-game-assets/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-hybrid-game-assets/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-isometric-arpg/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-isometric-arpg/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-mobile-threejs-games/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-mobile-threejs-games/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-rigged-game-assets/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-rigged-game-assets/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-threejs-enemy-systems/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-threejs-enemy-systems/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/build-vesperfall-review-assets/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-vesperfall-review-assets/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/create-game-vfx/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/create-game-vfx/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/design-action-combat/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-action-combat/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/design-game-encounters/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-game-encounters/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/game-dev-character-model/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-dev-character-model/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/optimize-threejs-games/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/optimize-threejs-games/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/ship-web-games/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/ship-web-games/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/test-playable-web-games/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/test-playable-web-games/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/game-development/tune-enemy-ai/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/tune-enemy-ai/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-bold-pop/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-bold-pop/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-flat-with-black/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-flat-with-black/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-flat/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-flat/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-framed-panel/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-framed-panel/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-grainy-gouache/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-grainy-gouache/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-halftone-line/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-halftone-line/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-ink-sketch/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-ink-sketch/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-isometric-mono/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-isometric-mono/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-line-interior/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-line-interior/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-one-line/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-one-line/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-outlined-cartoon/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-outlined-cartoon/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-teal-spot/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-teal-spot/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-two-colour-brush/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-two-colour-brush/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/illustration/illustration-vintage-emblem/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-vintage-emblem/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/aura-asset-images/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/aura-asset-images/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/create-ai-avatar/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/create-ai-avatar/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/digital-twin/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/digital-twin/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/html-explainer-video/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/html-explainer-video/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/html-reel/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/html-reel/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/unsplash-asset-images/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/unsplash-asset-images/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/media/url-to-motion-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/media/url-to-motion-design/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/ui/audit-ai-design-slop/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/audit-ai-design-slop/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/ui/design-first-ui-prompting/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/design-first-ui-prompting/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/ui/no-ai-design-slop/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/ui/no-ai-design-slop/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/video-editing/genjutsu-scene/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/genjutsu-scene/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/video-editing/making-of-film/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/making-of-film/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/add-mouse-driven-orbit/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/add-mouse-driven-orbit/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/add-shader-cursor-trail/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/add-shader-cursor-trail/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/agency-grid-layout-minimal/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/agency-grid-layout-minimal/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/ambient-section-particles/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/ambient-section-particles/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/animation-on-scroll/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animation-on-scroll/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/animation-systems/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animation-systems/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/atmosphere-background/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/atmosphere-background/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/background-grid-webgl/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/background-grid-webgl/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/beam-glow-states/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/beam-glow-states/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/beautiful-shadows/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/beautiful-shadows/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/blue-cloudy-clean-modern/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/blue-cloudy-clean-modern/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/blue-laser-clean-glass-layout/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/blue-laser-clean-glass-layout/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/book-serif-index/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/book-serif-index/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/bright-green-tech-system-webgl/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/bright-green-tech-system-webgl/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-awwwards-quality-sites/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-awwwards-quality-sites/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-interactive-particle-trail/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-interactive-particle-trail/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/clean-minimal-beige-light-mode/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/clean-minimal-beige-light-mode/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/cobejs/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cobejs/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/company-logos/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/company-logos/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/container-lines/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/container-lines/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/corner-diagonals/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/corner-diagonals/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/corner-lasers/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/corner-lasers/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/css-alpha-masking/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/css-alpha-masking/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/css-border-gradient/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/css-border-gradient/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/dark-blue-contrasting-clean/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dark-blue-contrasting-clean/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/dark-glass-clean-layout/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dark-glass-clean-layout/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/dither-ascii-ink-hover/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-ascii-ink-hover/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/dither-background/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-background/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/dither-laser-dark-mode/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-laser-dark-mode/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/documentary-brutalist-agency/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/documentary-brutalist-agency/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/editorial-portfolio-chapters/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-portfolio-chapters/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/editorial-service-booking/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-service-booking/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/editorial-tech/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-tech/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/falling-leaves/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/falling-leaves/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/fire-paper-loader/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/fire-paper-loader/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/framed-grid-layout/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/framed-grid-layout/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/framed-tech-dark-border-gradient/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/framed-tech-dark-border-gradient/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/funky-purple-container-tech/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/funky-purple-container-tech/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/generate-ledger-logo-register/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/generate-ledger-logo-register/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/glass-dark-mode-clock/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/glass-dark-mode-clock/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/glass-dark-ui/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/glass-dark-ui/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/globe-gl/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/globe-gl/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/globe-particles/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/globe-particles/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/gooey-blob-system/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gooey-blob-system/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/gsap-scrolltrigger-storytelling/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gsap-scrolltrigger-storytelling/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/gsap/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gsap/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/high-contrast-skeuomorphic-clean/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/high-contrast-skeuomorphic-clean/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/horizontal-scroll-scenes/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/horizontal-scroll-scenes/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/html-demo/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/html-demo/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/image-first-grid-layout/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-first-grid-layout/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/landing-page/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/landing-page/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/light-mode-paper-technical/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/light-mode-paper-technical/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/liquid-metal-border/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/liquid-metal-border/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/marquee-loop/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/marquee-loop/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/masked-reveal/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/masked-reveal/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/matterjs/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/matterjs/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/mesh-gradient-dark-blue-clean/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/mesh-gradient-dark-blue-clean/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/neoclassical-ledger-ui/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/neoclassical-ledger-ui/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/nested-container-clean-agency/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/nested-container-clean-agency/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/nested-container-frames/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/nested-container-frames/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/number-details/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/number-details/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/operational-enterprise-ai/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/operational-enterprise-ai/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/orange-clean-paper-saas/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/orange-clean-paper-saas/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/painted-product-showcase/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/painted-product-showcase/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/paper-cinder-transition/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/paper-cinder-transition/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/pointer-trail-emitter/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pointer-trail-emitter/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/pricing-page/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pricing-page/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/product-proof-saas/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/product-proof-saas/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/progressive-blur/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/progressive-blur/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/reveal-hover-effect/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-hover-effect/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-progress-timeline/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-progress-timeline/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-scrubbed-object-handoff/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-object-handoff/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-scrubbed-word-reveal/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-word-reveal/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/scroll-world-storytelling/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-world-storytelling/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/shaders-cursor-ripples/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/shaders-cursor-ripples/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/skeuomorphic-ui/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/skeuomorphic-ui/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/solar-duotone-bold/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/solar-duotone-bold/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/split-layout-technical/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/split-layout-technical/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/staggered-word-reveal/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/staggered-word-reveal/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/tailwindcss/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/tailwindcss/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/tech-green-dark-mode-modern/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/tech-green-dark-mode-modern/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/technical-wireframe-info-layout/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/technical-wireframe-info-layout/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/thinking-orbs/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/thinking-orbs/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/threejs-landscape/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-landscape/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/threejs-towers/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-towers/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/threejs-weather/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-weather/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/threejs/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/unicorn-studio/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/unicorn-studio/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/vantajs/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/vantajs/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/webgl-3d-object/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/webgl-3d-object/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/webgl-landing-steering/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/webgl-landing-steering/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/web-design/webgl-laser/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/webgl-laser/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/workflow/workflow-progress-screenshots/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/workflow/workflow-progress-screenshots/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/workflow/workflow-score-to-target/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/workflow/workflow-score-to-target/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/workflow/workflow-ship-change/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/workflow/workflow-ship-change/SKILL.md"
+    },
+    {
+      "source": "MengTo/Skills",
+      "path": "agent-skills/workflow/workflow-threads-manager/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/workflow/workflow-threads-manager/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/accessibility-agents/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/accessibility-agents/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/accessibility-catalogue/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/accessibility-catalogue/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/addyosmani-quality/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/addyosmani-quality/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/agentic-design-systems/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/agentic-design-systems/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ai-graphic-design-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ai-graphic-design-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/algorithmic-art/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/algorithmic-art/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/anatomy/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/anatomy/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/animate-css-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/animate-css-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/animate-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/animate-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/anthropics-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/anthropics-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/antvis-chart-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/antvis-chart-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/apple-hig-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/apple-hig-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/assimovt-productskills/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/assimovt-productskills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/awesome-design-skills/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/awesome-design-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/baseline-ui/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/baseline-ui/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/bencium-ux-designer/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/bencium-ux-designer/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/brand-design-md/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/brand-design-md/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/building-components/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/building-components/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/callstack-agent-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/callstack-agent-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/cc-slidev/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/cc-slidev/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/chadboyda-gtm/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/chadboyda-gtm/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/claud3/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/claud3/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/claude-pm-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/claude-pm-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/claude-wireframe-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/claude-wireframe-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/claude2figma/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/claude2figma/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/claudedesignskills/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/claudedesignskills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/cloudai-threejs/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/cloudai-threejs/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/cloudflare-web-perf/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/cloudflare-web-perf/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/color-expert/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/color-expert/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/composio-artifacts/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/composio-artifacts/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/content-catalogue/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/content-catalogue/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/content-strategy/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/content-strategy/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/copywriting-skill/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/copywriting-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/coreyhaines-marketing/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/coreyhaines-marketing/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/creative-director/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/creative-director/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/css-animation-skill/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/css-animation-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/d3js-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/d3js-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/dark-pattern-audit/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/dark-pattern-audit/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/data-analysis-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/data-analysis-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/data-viz-agent/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/data-viz-agent/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/deanpeters-pm-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/deanpeters-pm-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-auditor/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-auditor/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-brief/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-brief/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-catalogue/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-catalogue/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-consultation/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-consultation/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-debt-audit/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-debt-audit/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-engineering-catalogue/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-engineering-catalogue/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-for-ai/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-for-ai/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-html/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-html/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-impact-reporting/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-impact-reporting/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-lab/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-lab/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-motion-principles/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-motion-principles/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-negotiation/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-negotiation/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-review-garrytan/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-review-garrytan/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-sprint/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-sprint/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-system-governance/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-system-governance/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-tokens-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-tokens-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/design-with-claude/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/design-with-claude/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/designer-skills/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/designer-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/digidai-pm/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/digidai-pm/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/dimensional-drawing/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/dimensional-drawing/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/distinctive-frontend/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/distinctive-frontend/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/email-html-mjml/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/email-html-mjml/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/emilkowalski-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/emilkowalski-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/excalidraw-agents365/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/excalidraw-agents365/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/excalidraw-diagram/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/excalidraw-diagram/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/expo-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/expo-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/extract-design-md/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/extract-design-md/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/extract-design-system/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/extract-design-system/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/fal-ai-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/fal-ai-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/figma-catalogue/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/figma-catalogue/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/figma-official-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/figma-official-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/figma-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/figma-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/figma-variables-tokens-generator/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/figma-variables-tokens-generator/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/fixing-accessibility/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/fixing-accessibility/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/fixing-motion-performance/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/fixing-motion-performance/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/format-storybook/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/format-storybook/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/framer-motion-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/framer-motion-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/frontend-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/frontend-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/frontend-slides/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/frontend-slides/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/generative-media-skills/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/generative-media-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/google-fonts-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/google-fonts-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/google-stitch-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/google-stitch-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/gsap-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/gsap-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/guizang-ppt/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/guizang-ppt/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/hallmark/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/hallmark/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/hand-drawn-diagrams/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/hand-drawn-diagrams/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/hig-doctor/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/hig-doctor/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/html-ppt/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/html-ppt/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/huashu-art-motion/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/huashu-art-motion/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/huashu-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/huashu-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/humanize-ppt/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/humanize-ppt/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/humanize-text/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/humanize-text/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/hyperframes/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/hyperframes/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/impeccable/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/impeccable/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/information-architecture-and-navigation/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/information-architecture-and-navigation/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ink-google/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ink-google/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/interaction-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/interaction-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/interface-design-dammyjay/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/interface-design-dammyjay/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/interfaces-that-feel/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/interfaces-that-feel/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/kami/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/kami/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/lenny-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/lenny-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/liquid-glass-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/liquid-glass-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/localization-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/localization-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/logo-designer-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/logo-designer-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/magic-ui/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/magic-ui/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/make-interfaces-better/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/make-interfaces-better/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/markdown-viewer-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/markdown-viewer-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/marp-slide-quality/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/marp-slide-quality/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/marp-slides/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/marp-slides/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/mastepanoski-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/mastepanoski-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/material-3-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/material-3-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/microsoft-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/microsoft-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/mobile-app-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/mobile-app-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/mobile-app-ui-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/mobile-app-ui-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/motion-catalogue/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/motion-catalogue/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/motion-design-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/motion-design-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/motion/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/motion/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/nanobanan-ppt/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/nanobanan-ppt/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/neo-user-journey/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/neo-user-journey/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/nimbalyst-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/nimbalyst-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/oil-motion/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/oil-motion/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/open-design/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/open-design/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/openai-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/openai-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/p5js-hermes/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/p5js-hermes/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/phuryn-pm-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/phuryn-pm-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/plan-design-review/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/plan-design-review/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/platform-design-skills/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/platform-design-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/pm-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/pm-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/product-position/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/product-position/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/react-doctor/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/react-doctor/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/remotion/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/remotion/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/revealjs-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/revealjs-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/scroll-world/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/scroll-world/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/search-ux/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/search-ux/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/service-blueprint/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/service-blueprint/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/shadcn-ui/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/shadcn-ui/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/shader-dev/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/shader-dev/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/simota-agent-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/simota-agent-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/sleek-design-mobile-apps/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/sleek-design-mobile-apps/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/slidev-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/slidev-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/softaworks-agent-toolkit/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/softaworks-agent-toolkit/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/software-mansion-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/software-mansion-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/software-ux-research/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/software-ux-research/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/styleseed/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/styleseed/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/superdesign-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/superdesign-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/swiftui-claude-skills/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/swiftui-claude-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/swiftui-design-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/swiftui-design-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/swiftui-patterns/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/swiftui-patterns/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/taste-design-stitch/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/taste-design-stitch/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/taste-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/taste-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/textual-tui-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/textual-tui-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/threejs-claude-skill-package/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/threejs-claude-skill-package/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/threejs-ecs-ts/SKILL.md",
+      "topic": "web3d",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/threejs-ecs-ts/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/tui-design-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/tui-design-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ui-craft/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ui-craft/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ui-ux-pro-max/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ui-ux-pro-max/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/user-research-cookiy/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/user-research-cookiy/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ux-designer-skill/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ux-designer-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ux-ui-mastery/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ux-ui-mastery/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/ux-writing-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/ux-writing-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/vercel-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/vercel-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wcag-ai-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wcag-ai-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wcag-audit-patterns/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wcag-audit-patterns/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/webgpu-claude-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/webgpu-claude-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wiggle-claude-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wiggle-claude-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wireframe-skill/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wireframe-skill/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wireframer/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wireframer/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wondelai-skills/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wondelai-skills/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/work-with-design-systems/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/work-with-design-systems/SKILL.md"
+    },
+    {
+      "source": "podo/design-agent-skills",
+      "path": "skills/wpds/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/podo/design-agent-skills/blob/main/skills/wpds/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/connect-recommend/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/connect-recommend/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/connect-required-verification-information/SKILL.md",
+      "topic": "visual",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/connect-required-verification-information/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/metronome/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/metronome/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-apps/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-apps/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-best-practices/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-best-practices/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-bfcm-dashboard/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-bfcm-dashboard/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-directory/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-directory/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-docs/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-docs/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-implementation-planner/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-implementation-planner/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-pay/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-pay/SKILL.md"
+    },
+    {
+      "source": "stripe/ai",
+      "path": "skills/stripe-projects/SKILL.md",
+      "topic": "business",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/stripe/ai/blob/main/skills/stripe-projects/SKILL.md"
+    }
+  ]
+}

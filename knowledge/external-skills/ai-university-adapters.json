@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-11-28",
+  "count": 6,
+  "count_definition": "Six unique local skill routes identified from AI University assessment cards; updates merged into an existing route are listed separately.",
+  "meaning": "Guidance only. A summary-based card is not treated as a fully reviewed source SKILL.md. No original AI University skill text or executable code is copied.",
+  "analytics_basis": {
+    "archive": "ИИ Университет: ANALYSIS.md and CSV/JSONL analytics archive",
+    "assessment_rows": 1724,
+    "linked_material_paths": 1688,
+    "chatgpt_targeted_rows": 26,
+    "source_materials_available": false,
+    "note": "The delivered analytics archive contains material_file references and summaries, not the referenced materials directory."
+  },
+  "routes": [
+    {
+      "id": "commercial-site-audit",
+      "local_path": "skills/commercial-site-audit/SKILL.md",
+      "cards": [
+        "SK-0078"
+      ],
+      "source_material_path": "../materials/skill/gpt-audit-sajta.md",
+      "source_text_available": false,
+      "content_basis": "summary only; independently authored Russian guidance",
+      "status": "active_guidance_only",
+      "runtime_verification": "not_tested"
+    },
+    {
+      "id": "data-redaction-preflight",
+      "local_path": "skills/data-redaction-preflight/SKILL.md",
+      "cards": [
+        "SK-0339"
+      ],
+      "source_material_path": "../materials/skill/gpt-obezlichivatel.md",
+      "source_text_available": false,
+      "content_basis": "summary only; independently authored Russian guidance",
+      "status": "active_guidance_only",
+      "runtime_verification": "not_tested"
+    },
+    {
+      "id": "sales-call-analysis",
+      "local_path": "skills/sales-call-analysis/SKILL.md",
+      "cards": [
+        "SK-0058"
+      ],
+      "source_material_path": "../materials/skill/call-analysis.md",
+      "source_text_available": false,
+      "content_basis": "summary only; independently authored Russian guidance",
+      "status": "active_guidance_only",
+      "runtime_verification": "not_tested"
+    },
+    {
+      "id": "transcript-to-content",
+      "local_path": "skills/transcript-to-content/SKILL.md",
+      "cards": [
+        "SK-0716",
+        "SK-0040",
+        "SK-0268"
+      ],
+      "source_material_paths": [
+        "../materials/skill/gpt-statya-pismo-post-iz-transkripta.md",
+        "../materials/skill/gpt-youtube-opisanie.md",
+        "../materials/skill/gpt-kontent-dlya-eksperta.md"
+      ],
+      "source_text_available": false,
+      "content_basis": "three summaries combined into one user-requested-format workflow; independently authored Russian guidance",
+      "status": "active_guidance_only",
+      "runtime_verification": "not_tested"
+    },
+    {
+      "id": "customer-case-study",
+      "local_path": "skills/customer-case-study/SKILL.md",
+      "cards": [
+        "SK-0254"
+      ],
+      "source_material_path": "../materials/skill/case-study.md",
+      "source_text_available": false,
+      "content_basis": "summary only; independently authored Russian guidance",
+      "status": "active_guidance_only",
+      "runtime_verification": "not_tested"
+    },
+    {
+      "id": "ai-vendor-contract-review",
+      "local_path": "skills/ai-vendor-contract-review/SKILL.md",
+      "cards": [
+        "SK-0559"
+      ],
+      "source_material_path": "../materials/skill/claude-ai-governance-vendor-ai-review.md",
+      "source_text_available": false,
+      "content_basis": "AIU summary identified the need; full official Anthropic source separately reviewed and adapted",
+      "additional_source": {
+        "repository": "anthropics/claude-for-legal",
+        "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+        "path": "ai-governance-legal/skills/vendor-ai-review/SKILL.md",
+        "blob_sha": "e950a36241b4d2ea7d99a88f4234bc72c7eb09a5",
+        "license": "Apache-2.0"
+      },
+      "status": "active_guidance_only",
+      "runtime_verification": "not_tested"
+    }
+  ],
+  "merged_updates": [
+    {
+      "local_path": "skills/b2b-evidence-outreach/SKILL.md",
+      "cards": [
+        "SK-0501",
+        "SK-0502"
+      ],
+      "source_material_paths": [
+        "../materials/skill/audience-persona.md",
+        "../materials/skill/gpt-portret-ca.md"
+      ],
+      "source_text_available": false,
+      "content_basis": "summary-based account segmentation merged into existing B2B workflow; not a separate personality-profiling skill",
+      "additional_sources": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+          "license": "Apache-2.0",
+          "files": [
+            {
+              "path": "small-business/skills/grow-pipeline/SKILL.md",
+              "blob_sha": "468ff2571132dea327a794b0cae4ba81249f75fe"
+            },
+            {
+              "path": "small-business/skills/lead-finder/SKILL.md",
+              "blob_sha": "8a9296074ed341d7aae676413120e0a9dc9825b3"
+            },
+            {
+              "path": "small-business/skills/outreach-composer/SKILL.md",
+              "blob_sha": "fee4b24fd578ee3db72bb94ae297ced512cd1dff"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_limitations": [
+    "AI University summaries are discovery evidence, not full source skill review.",
+    "No new route has been tested on a real user project.",
+    "SK-0559 has a separately reviewed official upstream source; this does not validate any legal conclusion."
+  ]
+}

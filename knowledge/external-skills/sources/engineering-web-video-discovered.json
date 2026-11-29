@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "recorded_on": "2026-11-19",
+  "status": "DISCOVERY_ONLY",
+  "warning": "Listing verified upstream filenames, NOT technical correctness, commercial use permission, installation, or API access.",
+  "sources": [
+    {
+      "repository": "glotoff/freecad-skills",
+      "origin": "independent",
+      "branch": "main",
+      "tree_sha": "9fe36d37dfb1a0684b277a9d143876d45d1f6b15",
+      "skill_files": 6,
+      "canonical_unique_files": 3,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "cad-dev-skills/cad-dev-skills",
+      "origin": "independent",
+      "branch": "main",
+      "tree_sha": "11c3b9dfaaba39590a02967357173c47b8c33bb4",
+      "skill_files": 15,
+      "canonical_unique_files": 15,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "n3r/AgentCAD",
+      "origin": "independent",
+      "branch": "main",
+      "tree_sha": "4b00aa503776eef9404bea9e489f3a244f423d3c",
+      "skill_files": 16,
+      "canonical_unique_files": 16,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "WordPress/agent-skills",
+      "origin": "official",
+      "branch": "trunk",
+      "tree_sha": "7374e6f1c913b3b02b25465d266d9c0e0a04fc96",
+      "skill_files": 20,
+      "canonical_unique_files": 20,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "origin": "vendor",
+      "branch": "main",
+      "tree_sha": "6f55706d1069e512430582ad86e4e57dc07afe1b",
+      "skill_files": 13,
+      "canonical_unique_files": 13,
+      "license_status": "NOT_REVIEWED"
+    }
+  ],
+  "items": [
+    {
+      "source": "glotoff/freecad-skills",
+      "path": "skills/freecad-developer/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/glotoff/freecad-skills/blob/main/skills/freecad-developer/SKILL.md"
+    },
+    {
+      "source": "glotoff/freecad-skills",
+      "path": "skills/freecad-power-user/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/glotoff/freecad-skills/blob/main/skills/freecad-power-user/SKILL.md"
+    },
+    {
+      "source": "glotoff/freecad-skills",
+      "path": "skills/freecad-user/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/glotoff/freecad-skills/blob/main/skills/freecad-user/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/brep-topology-review/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/brep-topology-review/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-3d-ui-review/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-3d-ui-review/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-code-review/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-code-review/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-debugging-assistant/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-debugging-assistant/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-documentation-writer/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-documentation-writer/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-domain-context/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-domain-context/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-file-interop/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-file-interop/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-performance-optimizer/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-performance-optimizer/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-test-generator/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-test-generator/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/cad-validator-designer/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/cad-validator-designer/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/computational-geometry/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/computational-geometry/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/dfm-manufacturing-checks/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/dfm-manufacturing-checks/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/geometry-math/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/geometry-math/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/mesh-quality-review/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/mesh-quality-review/SKILL.md"
+    },
+    {
+      "source": "cad-dev-skills/cad-dev-skills",
+      "path": "skills/tolerance-gdt-review/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/cad-dev-skills/cad-dev-skills/blob/main/skills/tolerance-gdt-review/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/assemblies-and-mates/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/assemblies-and-mates/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/brackets-and-mounts/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/brackets-and-mounts/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/design-specs/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/design-specs/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/enclosures/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/enclosures/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/fdm-design-rules/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/fdm-design-rules/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/fem-workflow/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/fem-workflow/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/fits-and-clearances/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/fits-and-clearances/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/holes/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/holes/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/patterns/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/patterns/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/ribs-bosses-draft/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/ribs-bosses-draft/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/robust-parametrics/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/robust-parametrics/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/selectors-and-occt-failures/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/selectors-and-occt-failures/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/sheet-metal/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/sheet-metal/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/sketch-solver/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/sketch-solver/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/snap-fits/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/snap-fits/SKILL.md"
+    },
+    {
+      "source": "n3r/AgentCAD",
+      "path": "agentcad/skills/threads-and-fasteners/SKILL.md",
+      "topic": "cad",
+      "tentative_priority": "P0",
+      "audit_state": "discovered",
+      "url": "https://github.com/n3r/AgentCAD/blob/main/agentcad/skills/threads-and-fasteners/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/blueprint/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wordpress-router/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wordpress-router/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-abilities-api/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-api/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-abilities-audit/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-abilities-verify/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-verify/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-ability-development/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-ability-development/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-block-development/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-block-development/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-block-themes/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-block-themes/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-env/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-env/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-interactivity-api/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-interactivity-api/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-patterns/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-patterns/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-performance/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-performance/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-phpstan/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-phpstan/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-playground/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-playground/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-plugin-development/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-development/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-plugin-directory-guidelines/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-directory-guidelines/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-project-triage/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-project-triage/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-rest-api/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-rest-api/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wp-wpcli-and-ops/SKILL.md",
+      "topic": "web",
+      "tentative_priority": "P2",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-wpcli-and-ops/SKILL.md"
+    },
+    {
+      "source": "WordPress/agent-skills",
+      "path": "skills/wpds/SKILL.md",
+      "topic": "misc",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wpds/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-best-practices/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-captions/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-captions/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-create/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-create/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-docs/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-docs/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-interactivity/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-interactivity/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-license/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-license/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-maps/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-maps/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-markup/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-markup/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-multimedia/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-multimedia/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-render/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-render/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-saas/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-saas/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-studio/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-studio/SKILL.md"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "path": "skills/remotion-upgrade/SKILL.md",
+      "topic": "video",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-upgrade/SKILL.md"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "schema_version": "audit-2",
-  "source_registry_review_date": "2026-11-28",
-  "meaning": "Инвентаризация инструкций: full_text — полный текст; sanitized_text — текст с исключёнными частными деталями; sanitized_summary — редакционный конспект изученных правил; index_only — только запись реестра. Не подтверждение установленного runtime.",
+  "schema_version": "audit-3",
+  "source_registry_review_date": "2026-11-29",
+  "meaning": "Full_text: идентичный исходный текст; sanitized_text: публичная редакция с исключёнными или обобщёнными частными данными (в том числе значительные сокращения для коммерческой методики). Индекс не подтверждает наличие runtime.",
   "skills": [
     {
       "id": "audio-transcribe",
@@ -70,8 +70,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/client-server-archive/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/client-server-archive/SKILL.md"
     },
     {
       "id": "cn",
@@ -91,9 +91,9 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
       "declared_name": "Калькуляции КП CN",
-      "audit_path": "../skills/cn/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/cn/SKILL.md"
     },
     {
       "id": "doc-to-markdown",
@@ -137,8 +137,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/html-robocell-customer-cad/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/html-robocell-customer-cad/SKILL.md"
     },
     {
       "id": "html-robocell-first-pass",
@@ -158,8 +158,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/html-robocell-first-pass/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/html-robocell-first-pass/SKILL.md"
     },
     {
       "id": "html-robocell-layout",
@@ -177,8 +177,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/html-robocell-layout/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/html-robocell-layout/SKILL.md"
     },
     {
       "id": "html-robocell-safety-estop",
@@ -193,8 +193,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/html-robocell-safety-estop/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/html-robocell-safety-estop/SKILL.md"
     },
     {
       "id": "html-robocell-visual",
@@ -209,8 +209,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/html-robocell-visual/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/html-robocell-visual/SKILL.md"
     },
     {
       "id": "html3d-concept-qa",
@@ -225,8 +225,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/html3d-concept-qa/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/html3d-concept-qa/SKILL.md"
     },
     {
       "id": "human-writing",
@@ -277,8 +277,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/kp-pptx-build/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/kp-pptx-build/SKILL.md"
     },
     {
       "id": "office-render-qa",
@@ -335,8 +335,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/robocell-cost-path/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/robocell-cost-path/SKILL.md"
     },
     {
       "id": "sharepoint-public-fetch",
@@ -365,8 +365,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/siegmund-robocell-fixturing/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/siegmund-robocell-fixturing/SKILL.md"
     },
     {
       "id": "video-contact-sheets",
@@ -396,8 +396,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/welding-knowledge-base/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/welding-knowledge-base/SKILL.md"
     },
     {
       "id": "photorealism-qa",
@@ -447,8 +447,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../.agents/skills/wow-art-direction-gate/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../.agents/skills/wow-art-direction-gate/SKILL.md"
     },
     {
       "id": "kuka-sim-native-cell",
@@ -593,8 +593,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/product-card-infographic/AUDIT-SUMMARY.md"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/product-card-infographic/SKILL.md"
     },
     {
       "id": "responsive-animation-acceptance",
@@ -604,6 +604,7 @@
         "анимированный сайт",
         "мобильные анимации",
         "лендинг",
+        "одуванчик",
         "дизайн сайта портфолио",
         "анимация сайта"
       ],
@@ -1090,8 +1091,8 @@
       ],
       "status": "active",
       "origin": "2026-11-20-marketplace",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/marketplace-cover-qa/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/marketplace-cover-qa/SKILL.md"
     },
     {
       "id": "kp-task-statement",
@@ -1113,8 +1114,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-user-request",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/kp-task-statement/AUDIT-SUMMARY.md"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/kp-task-statement/SKILL.md"
     },
     {
       "id": "kp-customer-logo",
@@ -1230,8 +1231,8 @@
       ],
       "status": "active",
       "origin": "2026-11-25-kp-design-regression",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/kp-editorial-design/AUDIT-SUMMARY.md"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/kp-editorial-design/SKILL.md"
     },
     {
       "id": "project-security-audit",
@@ -1325,8 +1326,8 @@
       ],
       "status": "active",
       "origin": "2026-11-27-ai-curriculum-adaptation",
-      "audit_coverage": "sanitized_summary",
-      "audit_path": "../skills/local-agent-runtime/AUDIT-SUMMARY.md"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/local-agent-runtime/SKILL.md"
     },
     {
       "id": "requirements-traceability",
@@ -1630,6 +1631,29 @@
       "origin": "2026-11-29-opengame-review",
       "audit_coverage": "full_text",
       "audit_path": "../skills/browser-game-production/SKILL.md"
+    },
+    {
+      "id": "animation-tool-routing",
+      "path": "skills/animation-tool-routing/SKILL.md",
+      "topic": "visual",
+      "triggers": [
+        "выбрать движок анимации",
+        "программная анимация",
+        "анимация через код",
+        "Motion Canvas",
+        "Manim",
+        "Remotion",
+        "анимационный ролик через код",
+        "библиотеки анимации"
+      ],
+      "requires": [
+        "visual-acceptance-gate",
+        "release-evidence-gate"
+      ],
+      "status": "active",
+      "origin": "2026-11-29-animation-tools-review",
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/animation-tool-routing/SKILL.md"
     }
   ]
 }

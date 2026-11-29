@@ -1,0 +1,4074 @@
+{
+  "schema_version": "1.0",
+  "recorded_on": "2026-11-19",
+  "status": "DISCOVERY_ONLY",
+  "warning": "Microsoft/cat-agent-skills is a submissions collection: repository owner is not an endorsement of every submission. No code installed or executed.",
+  "sources": [
+    {
+      "repository": "microsoft/skills",
+      "origin": "official",
+      "branch": "main",
+      "tree_sha": "b35d2c60fac796bfd2cfd14ad3f550c73e92d9bb",
+      "skill_files": 215,
+      "license_status": "NOT_REVIEWED"
+    },
+    {
+      "repository": "microsoft/cat-agent-skills",
+      "origin": "community_submissions",
+      "branch": "main",
+      "tree_sha": "189409b5be6caf7c83bfaac1857044e72b053dbe",
+      "skill_files": 291,
+      "license_status": "NOT_REVIEWED"
+    }
+  ],
+  "items": [
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/aks-cost-optimization/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/aks-skills/skills/aks-cost-optimization/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/aks-gpu-inference/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/aks-skills/skills/aks-gpu-inference/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/aks-known-issues/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/aks-skills/skills/aks-known-issues/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/aks-network-capture/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/aks-skills/skills/aks-network-capture/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/aks-troubleshooting/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/aks-skills/skills/aks-troubleshooting/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/azure-search-nav/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/aks-skills/skills/azure-search-nav/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-advisor/skills/azure-advisor-actionability/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-advisor/skills/azure-advisor-actionability/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-advisor/skills/azure-advisor-cost-optimization/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-advisor/skills/azure-advisor-cost-optimization/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-advisor/skills/azure-advisor/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-advisor/skills/azure-advisor/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-cost/skills/cost-analysis/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-cost/skills/cost-estimation/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-cost/skills/cost-estimation/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-cost/skills/cost-governance/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-cost/skills/cost-governance/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-cost/skills/cost-optimization/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-cost/skills/cost-optimization/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql-graph/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql-graph/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-local-skills/skills/azure-local-multi-rack/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-local-skills/skills/azure-local-multi-rack/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-local-skills/skills/azure-local/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-local-skills/skills/azure-local/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-observability/skills/assess-observability-health/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-observability/skills/assess-observability-health/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-observability/skills/connect-observability/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-observability/skills/connect-observability/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-observability/skills/troubleshoot-observability/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-observability/skills/troubleshoot-observability/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-observability/skills/verify-observability-fix/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-observability/skills/verify-observability-fix/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-ai-agents-persistent-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-agents-persistent-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-ai-document-intelligence-dotnet/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-document-intelligence-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-eventgrid-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-eventgrid-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-eventhub-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-eventhub-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-identity-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-identity-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apicenter-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apicenter-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-applicationinsights-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-applicationinsights-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-botservice-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-botservice-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-fabric-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-fabric-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-mongodbatlas-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-mongodbatlas-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-weightsandbiases-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-weightsandbiases-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-cosmosdb-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-cosmosdb-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-durabletask-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-durabletask-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-mysql-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-mysql-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-playwright-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-playwright-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-postgresql-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-postgresql-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-sql-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-sql-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-search-documents-dotnet/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-search-documents-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-security-keyvault-keys-dotnet/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-security-keyvault-keys-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-servicebus-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-servicebus-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/m365-agents-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/m365-agents-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-agents-persistent-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-agents-persistent-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-anomalydetector-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-anomalydetector-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-contentsafety-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-contentsafety-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-formrecognizer-java/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-formrecognizer-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-projects-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-projects-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-ai-voicelive-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-voicelive-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-appconfiguration-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-appconfiguration-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-communication-callautomation-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-callautomation-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-communication-callingserver-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-callingserver-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-communication-chat-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-chat-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-communication-sms-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-sms-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-compute-batch-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-compute-batch-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-cosmos-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-cosmos-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-data-tables-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-data-tables-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-eventgrid-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-eventgrid-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-eventhub-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-eventhub-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-messaging-webpubsub-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-messaging-webpubsub-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-opentelemetry-exporter-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-monitor-query-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-query-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-security-keyvault-keys-java/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-security-keyvault-keys-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-security-keyvault-secrets-java/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-security-keyvault-secrets-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-storage-blob-java/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-storage-blob-java/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/agent-framework-azure-ai-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/agent-framework-azure-ai-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-contentsafety-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-contentsafety-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-language-conversations-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-language-conversations-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-textanalytics-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-textanalytics-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-transcription-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-transcription-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-translation-document-py/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-translation-document-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-translation-text-py/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-translation-text-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-containerregistry-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-containerregistry-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-data-tables-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-data-tables-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-eventgrid-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-eventgrid-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-eventhub-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-eventhub-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-keyvault-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-keyvault-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-mgmt-apicenter-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-apicenter-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-mgmt-apimanagement-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-apimanagement-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-monitor-ingestion-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-ingestion-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-search-documents-py/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-search-documents-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-servicebus-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-servicebus-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-storage-blob-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-blob-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-storage-file-share-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-file-share-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-storage-queue-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-queue-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/pydantic-models-py/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/pydantic-models-py/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-keyvault-certificates-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-certificates-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-keyvault-secrets-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-secrets-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-storage-blob-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-storage-blob-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-rust/skills/azure-storage-queue-rust/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-storage-queue-rust/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-cosmos-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-cosmos-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-eventhub-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-eventhub-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-identity-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-keyvault-keys-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-keyvault-keys-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-keyvault-secrets-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-keyvault-secrets-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-monitor-opentelemetry-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-monitor-opentelemetry-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-postgres-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-postgres-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-servicebus-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-servicebus-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-storage-queue-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-queue-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-web-pubsub-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-web-pubsub-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/react-flow-node-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/react-flow-node-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/zustand-store-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/zustand-store-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/airunway-aks-setup/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/airunway-aks-setup/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/appinsights-instrumentation/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/appinsights-instrumentation/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-ai/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-ai/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-aigateway/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-aigateway/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-app-onboard/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-cloud-migrate/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-cloud-migrate/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-compliance/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-compliance/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-compute/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-compute/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-deploy/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-deploy/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-enterprise-infra-planner/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-enterprise-infra-planner/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-kubernetes/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-kubernetes/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-kubernetes/azure-kubernetes-app-deploy/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-kubernetes/azure-kubernetes-app-deploy/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-kubernetes/azure-kubernetes-automatic-readiness/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-kubernetes/azure-kubernetes-automatic-readiness/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-kusto/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-kusto/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-messaging/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-messaging/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-prepare/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-prepare/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-quotas/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-reliability/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-reliability/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-storage/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-storage/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-upgrade/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-upgrade/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/azure-validate/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-validate/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/discover-azure-skills/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/discover-azure-skills/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/entra-agent-id/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/entra-agent-id/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/entra-app-registration/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/microsoft-foundry/finetuning/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/finetuning/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/capacity/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/capacity/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/preset/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/preset/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-ado-convert/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-ado-convert/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-agents-md/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-agents-md/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-architect/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-architect/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-changelog/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-changelog/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-llms-txt/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-llms-txt/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-onboarding/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-onboarding/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-qa/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-qa/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-researcher/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-researcher/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/deep-wiki/skills/wiki-vitepress/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-vitepress/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/foundry-iq-skills/skills/foundry-iq/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/foundry-iq-skills/skills/foundry-iq/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/microsoft-365-agents-toolkit/skills/declarative-agent-developer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/declarative-agent-developer/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/microsoft-365-agents-toolkit/skills/install-atk/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/install-atk/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/slack-to-teams/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/slack-to-teams/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/plugins/microsoft-365-agents-toolkit/skills/ui-widget-developer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/ui-widget-developer/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/applicationinsights-web-ts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/applicationinsights-web-ts/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/cloud-solution-architect/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/cloud-solution-architect/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/continual-learning/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/continual-learning/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/copilot-sdk/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/copilot-sdk/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/debugview/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/debugview/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/entra-agent-id/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/entra-agent-id/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/frontend-design-review/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/frontend-design-review/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/github-issue-creator/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/github-issue-creator/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/kql/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/kql/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/mcp-builder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/mcp-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/microsoft-docs/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/microsoft-docs/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/podcast-generation/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/podcast-generation/SKILL.md"
+    },
+    {
+      "source": "microsoft/skills",
+      "path": ".github/skills/skill-creator/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/skills/blob/main/.github/skills/skill-creator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/accessibility-pass/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/accessibility-pass/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/acroform-writer/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/acroform-writer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/action-items-todo/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/action-items-todo/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/agent-evaluation-designer/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/agent-evaluation-designer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/agent-harness-explorer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/agent-harness-explorer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/agent-performance-triage/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/agent-performance-triage/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/agent-rai-impact-assessment/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/agent-rai-impact-assessment/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/agent-red-team/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/agent-red-team/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/ai-demo-assistant/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/ai-demo-assistant/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/ai-first-process-redesign/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/ai-first-process-redesign/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/ai-usecase-assessment/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/ai-usecase-assessment/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/anonymised-case-study-writer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/anonymised-case-study-writer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/answer-research/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/answer-research/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/b2b-outreach-suite/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/b2b-outreach-suite/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/blog-content-auditor/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/blog-content-auditor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/blog-post-structure-pass/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/blog-post-structure-pass/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/booth-loop-video/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/booth-loop-video/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/brand-template-enforcer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/brand-template-enforcer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/brand-voice-pass/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/brand-voice-pass/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/breathing-room/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/breathing-room/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/browser-uat-analyst/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/browser-uat-analyst/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/business-case-composer/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/business-case-composer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/business-os/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/business-os/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/call-for-speakers-digest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/call-for-speakers-digest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/campaign-deck-builder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/campaign-deck-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/cim-teardown/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/cim-teardown/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/company-profile-pack/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/company-profile-pack/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/comps-analysis/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/comps-analysis/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/coverage-meeting-prep-debrief/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/coverage-meeting-prep-debrief/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/dd-checklist/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/dd-checklist/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/document-diligence/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/document-diligence/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/earnings-note/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/earnings-note/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/ic-memo/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/ic-memo/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/merger-model/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/merger-model/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/capital-markets-for-cowork/skills/pitch-deck-skeleton/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/capital-markets-for-cowork/skills/pitch-deck-skeleton/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/case-preparation-brief/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/case-preparation-brief/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/case-triage/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/case-triage/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/chart-builder/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/chart-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/classic-text-adventure/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/classic-text-adventure/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clinical-documentation-companion/coding-rationale/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clinical-documentation-companion/coding-rationale/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clinical-documentation-companion/document-derive/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clinical-documentation-companion/document-derive/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clinical-documentation-companion/handoff-draft/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clinical-documentation-companion/handoff-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clinical-documentation-companion/note-context/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clinical-documentation-companion/note-context/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clinical-documentation-companion/quality-gap-check/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clinical-documentation-companion/quality-gap-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clipchamp-video/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clipchamp-video/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/clt-hr-assistant/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/clt-hr-assistant/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/commenting-content/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/commenting-content/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/competitive-battlecard-builder/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/competitive-battlecard-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/competitive-strategy/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/competitive-strategy/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/conditional-chat-reminder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/conditional-chat-reminder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/conference-session-abstract-pack/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/conference-session-abstract-pack/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/content-quality-auditor/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/content-quality-auditor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/copilot-agent-advisor/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/copilot-agent-advisor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/copilot-studio-adaptive-card-builder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/copilot-studio-adaptive-card-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/copilot-studio-agent-test/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/copilot-studio-agent-test/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/copilot-studio-harness-picker/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/copilot-studio-harness-picker/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/copilot-studio-mcp-readiness/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/copilot-studio-mcp-readiness/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/copilot-studio-topic-blueprint/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/copilot-studio-topic-blueprint/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/cowork-consumption-advisor/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/cowork-consumption-advisor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/cowork-plugin-engineer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/cowork-plugin-engineer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/cowork-use-case-one-pager/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/cowork-use-case-one-pager/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/create-copilot-adoption-dashboard/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/create-copilot-adoption-dashboard/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/customer-engagement-and-deal-risk-insights/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/customer-engagement-and-deal-risk-insights/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/customer-service-order-support/context-assemble/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/customer-service-order-support/context-assemble/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/customer-service-order-support/handoff-packet/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/customer-service-order-support/handoff-packet/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/customer-service-order-support/inquiry-intake/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/customer-service-order-support/inquiry-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/customer-service-order-support/knowledge-retrieve/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/customer-service-order-support/knowledge-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/customer-service-order-support/resolution-draft/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/customer-service-order-support/resolution-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/deal-catchup/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/deal-catchup/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/deliverable-review-quality-gate/skills/assertion-map/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/deliverable-review-quality-gate/skills/assertion-map/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/deliverable-review-quality-gate/skills/criteria-retrieve/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/deliverable-review-quality-gate/skills/criteria-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/deliverable-review-quality-gate/skills/deliverable-ingest/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/deliverable-review-quality-gate/skills/deliverable-ingest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/deliverable-review-quality-gate/skills/gate-check/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/deliverable-review-quality-gate/skills/gate-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/deliverable-review-quality-gate/skills/review-packet/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P1",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/deliverable-review-quality-gate/skills/review-packet/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/denials-appeals-response/appeal-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/denials-appeals-response/appeal-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/denials-appeals-response/deadline-track/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/denials-appeals-response/deadline-track/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/denials-appeals-response/denial-classify/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/denials-appeals-response/denial-classify/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/denials-appeals-response/evidence-assemble/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/denials-appeals-response/evidence-assemble/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/denials-appeals-response/policy-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/denials-appeals-response/policy-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/discharge-care-transition/admission-synthesise/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/discharge-care-transition/admission-synthesise/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/discharge-care-transition/followup-plan/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/discharge-care-transition/followup-plan/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/discharge-care-transition/med-reconcile/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/discharge-care-transition/med-reconcile/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/discharge-care-transition/patient-instructions/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/discharge-care-transition/patient-instructions/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/discharge-care-transition/summary-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/discharge-care-transition/summary-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/doc-format-converter/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/doc-format-converter/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/draft-customer-reply/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/draft-customer-reply/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/accessible-learning-materials/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/accessible-learning-materials/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/ai-rollout-education/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/ai-rollout-education/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/discussion-insights-for-education/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/discussion-insights-for-education/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/evidence-package-for-education/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/evidence-package-for-education/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/governance-review-for-education/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/governance-review-for-education/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/instructional-continuity/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/instructional-continuity/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/instructional-retrospective/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/instructional-retrospective/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/policy-change-pack-for-education/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/policy-change-pack-for-education/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/research-project-brief/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/research-project-brief/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/education-for-cowork/weekly-brief-for-education/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/weekly-brief-for-education/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-closeout-knowledge-harvest/skills/artifact-assemble/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-closeout-knowledge-harvest/skills/artifact-assemble/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-closeout-knowledge-harvest/skills/asset-identify/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-closeout-knowledge-harvest/skills/asset-identify/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-closeout-knowledge-harvest/skills/knowledge-record/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-closeout-knowledge-harvest/skills/knowledge-record/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-closeout-knowledge-harvest/skills/lesson-cluster/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-closeout-knowledge-harvest/skills/lesson-cluster/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-closeout-knowledge-harvest/skills/sanitize-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-closeout-knowledge-harvest/skills/sanitize-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-mobilization-onboarding-pack/skills/engagement-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-mobilization-onboarding-pack/skills/engagement-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-mobilization-onboarding-pack/skills/knowledge-match/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-mobilization-onboarding-pack/skills/knowledge-match/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-mobilization-onboarding-pack/skills/pack-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-mobilization-onboarding-pack/skills/pack-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-mobilization-onboarding-pack/skills/roster-pull/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-mobilization-onboarding-pack/skills/roster-pull/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-mobilization-onboarding-pack/skills/wall-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-mobilization-onboarding-pack/skills/wall-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-staffing-bench-match/skills/bench-query/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-staffing-bench-match/skills/bench-query/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-staffing-bench-match/skills/constraint-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-staffing-bench-match/skills/constraint-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-staffing-bench-match/skills/fit-score/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-staffing-bench-match/skills/fit-score/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-staffing-bench-match/skills/role-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-staffing-bench-match/skills/role-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/engagement-staffing-bench-match/skills/slate-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/engagement-staffing-bench-match/skills/slate-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/enterprise-agent-design-authority/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/enterprise-agent-design-authority/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/eu-greenwashing-analysis/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/eu-greenwashing-analysis/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/exam-prep-learning-plan-builder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/exam-prep-learning-plan-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/explainer-video/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/explainer-video/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/3-statements/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/3-statements/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/audit-evidence-package/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/audit-evidence-package/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/budget-consolidation/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/budget-consolidation/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/close-status-digest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/close-status-digest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/dataset-analysis-report/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/dataset-analysis-report/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/dcf-valuation/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/dcf-valuation/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/exec-update/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/exec-update/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/expense-itemization/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/expense-itemization/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/forecast-review-prep/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/forecast-review-prep/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/lbo-model/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/lbo-model/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/quarterly-workback/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/quarterly-workback/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/stakeholder-qa-prep/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/stakeholder-qa-prep/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/finance-for-cowork/skills/variance-commentary/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/finance-for-cowork/skills/variance-commentary/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-asset-management/skills/consultant-database-refresh/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-asset-management/skills/consultant-database-refresh/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-asset-management/skills/institutional-client-review-prep/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-asset-management/skills/institutional-client-review-prep/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-asset-management/skills/investment-commentary-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-asset-management/skills/investment-commentary-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-asset-management/skills/peer-product-intelligence/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-asset-management/skills/peer-product-intelligence/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-asset-management/skills/rfp-ddq-response-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-asset-management/skills/rfp-ddq-response-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-asset-management/skills/security-research-brief/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-asset-management/skills/security-research-brief/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-commercial-banking/skills/borrower-prospect-research/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-commercial-banking/skills/borrower-prospect-research/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-commercial-banking/skills/covenant-compliance-check/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-commercial-banking/skills/covenant-compliance-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-commercial-banking/skills/credit-annual-review-packet/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-commercial-banking/skills/credit-annual-review-packet/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-commercial-banking/skills/credit-memo-narrative/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-commercial-banking/skills/credit-memo-narrative/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-commercial-banking/skills/financial-statement-spread/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-commercial-banking/skills/financial-statement-spread/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-commercial-banking/skills/rm-call-prep-followup/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-commercial-banking/skills/rm-call-prep-followup/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-risk-and-compliance/enforcement-action-review/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-risk-and-compliance/enforcement-action-review/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-risk-and-compliance/exam-request-response/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-risk-and-compliance/exam-request-response/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-risk-and-compliance/kyc-research-pack/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-risk-and-compliance/kyc-research-pack/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-risk-and-compliance/policy-gap-analysis/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-risk-and-compliance/policy-gap-analysis/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-risk-and-compliance/reg-change-triage/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-risk-and-compliance/reg-change-triage/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/fsi-risk-and-compliance/vendor-risk-review/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/fsi-risk-and-compliance/vendor-risk-review/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/gantt-chart-generator/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/gantt-chart-generator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/generating-podcast-script/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/generating-podcast-script/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/global-greenwashing-claim-auditor/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/global-greenwashing-claim-auditor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/grab-my-files/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/grab-my-files/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/holiday-recap/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/holiday-recap/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/idea-refiner/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/idea-refiner/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/inbox-triage/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/inbox-triage/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/institutional-knowledge/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/institutional-knowledge/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/iterative-file-editing/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/iterative-file-editing/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/knowledge-corpus-curator/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/knowledge-corpus-curator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/knowledge-harvest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/knowledge-harvest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/knowledge-source-router/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/knowledge-source-router/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/kql-grounded-queries/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/kql-grounded-queries/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/lab-column-mapper/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/lab-column-mapper/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/analyze-related-contracts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/analyze-related-contracts/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/build-case-chronology/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/build-case-chronology/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/check-cross-references/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/check-cross-references/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/check-defined-terms/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/check-defined-terms/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/check-execution-readiness/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/check-execution-readiness/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/compare-across-jurisdictions/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/compare-across-jurisdictions/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/compare-key-terms/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/compare-key-terms/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/create-playbook/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/create-playbook/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/draft-legal-memo/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/draft-legal-memo/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/draft-minutes-and-resolutions/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/draft-minutes-and-resolutions/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/draft-new-contract/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/draft-new-contract/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/edit-contract/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/edit-contract/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/explain-legal-concepts/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/explain-legal-concepts/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/extract-obligations-and-deadlines/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/extract-obligations-and-deadlines/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/identify-regulatory-gaps/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/identify-regulatory-gaps/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/improve-legal-prompt/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/improve-legal-prompt/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/legal-reasoning/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/legal-reasoning/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/review-contract/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/review-contract/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/summarize-legal-matters/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/summarize-legal-matters/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/legal-for-cowork/skills/summarize-redlines/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/legal-for-cowork/skills/summarize-redlines/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/linkedin-content-system/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/linkedin-content-system/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/linkedin-content-writer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/linkedin-content-writer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/lookup-dataverse-table/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/lookup-dataverse-table/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/maintenance-triage/criticality-rank/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/maintenance-triage/criticality-rank/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/maintenance-triage/failure-mode-rank/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/maintenance-triage/failure-mode-rank/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/maintenance-triage/fault-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/maintenance-triage/fault-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/maintenance-triage/history-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/maintenance-triage/history-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/maintenance-triage/work-order-update/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/maintenance-triage/work-order-update/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/mct-excellence-iq/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/mct-excellence-iq/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/meeting-analyzer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/meeting-analyzer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/meeting-moments-library-builder-cowork/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/meeting-moments-library-builder-cowork/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/meeting-prep/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/meeting-prep/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/microsoft-ai-platform-advisor/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/microsoft-ai-platform-advisor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/monte-carlo-analysis/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/monte-carlo-analysis/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/own-voice-builder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/own-voice-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/pattern-radar/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/pattern-radar/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/pdf-table-data-conversion/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/pdf-table-data-conversion/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/persona-reaction-panel/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/persona-reaction-panel/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/phi-deidentifier/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/phi-deidentifier/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/pipeline-prioritizer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/pipeline-prioritizer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/post-meeting-follow-up/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/post-meeting-follow-up/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/pov-line-generator/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/pov-line-generator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/power-automate-desktop-assessment/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/power-automate-desktop-assessment/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/power-automate-documentation/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/power-automate-documentation/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/power-bi-model-review/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/power-bi-model-review/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/power-platform-solution-compare/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/power-platform-solution-compare/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/presentation-talk-track-builder/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/presentation-talk-track-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/prior-auth-assist/criteria-extract/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/prior-auth-assist/criteria-extract/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/prior-auth-assist/evidence-match/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/prior-auth-assist/evidence-match/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/prior-auth-assist/gap-report/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/prior-auth-assist/gap-report/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/prior-auth-assist/necessity-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/prior-auth-assist/necessity-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/prior-auth-assist/policy-ingest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/prior-auth-assist/policy-ingest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/process-sop-architect/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/process-sop-architect/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/product-content-catalog-enrichment/attribute-normalize/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/product-content-catalog-enrichment/attribute-normalize/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/product-content-catalog-enrichment/claim-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/product-content-catalog-enrichment/claim-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/product-content-catalog-enrichment/completeness-score/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/product-content-catalog-enrichment/completeness-score/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/product-content-catalog-enrichment/content-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/product-content-catalog-enrichment/content-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/product-content-catalog-enrichment/source-ingest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/product-content-catalog-enrichment/source-ingest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/qr-code-builder/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/qr-code-builder/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/quality-inspection/defect-grade/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/quality-inspection/defect-grade/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/quality-inspection/ncr-draft/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/quality-inspection/ncr-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/quality-inspection/spec-ingest/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/quality-inspection/spec-ingest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/quality-inspection/tolerance-check/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/quality-inspection/tolerance-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/redlining-content/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/redlining-content/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/reg-submission-authoring/consistency-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/reg-submission-authoring/consistency-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/reg-submission-authoring/section-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/reg-submission-authoring/section-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/reg-submission-authoring/section-plan/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/reg-submission-authoring/section-plan/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/reg-submission-authoring/source-ingest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/reg-submission-authoring/source-ingest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/reg-submission-authoring/submission-assemble/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/reg-submission-authoring/submission-assemble/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/regulation-monitor/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/regulation-monitor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/returns-refund-case/case-packet/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/returns-refund-case/case-packet/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/returns-refund-case/eligibility-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/returns-refund-case/eligibility-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/returns-refund-case/policy-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/returns-refund-case/policy-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/returns-refund-case/reason-classify/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/returns-refund-case/reason-classify/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/returns-refund-case/return-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/returns-refund-case/return-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/rich-html-presentation/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/rich-html-presentation/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/root-cause-analysis/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/root-cause-analysis/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/route-map-visualizer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/route-map-visualizer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/safety-incident-assist/ehs-knowledge-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/safety-incident-assist/ehs-knowledge-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/safety-incident-assist/incident-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/safety-incident-assist/incident-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/safety-incident-assist/incident-writeup/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/safety-incident-assist/incident-writeup/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/safety-incident-assist/routing-notify/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/safety-incident-assist/routing-notify/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/safety-incident-assist/severity-recordability/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/safety-incident-assist/severity-recordability/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/sales-progress-update/SKILL.md",
+      "topic": "sales",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/sales-progress-update/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/sap-power-platform-integration-architect/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/sap-power-platform-integration-architect/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/scrollytelling-data/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/scrollytelling-data/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/semantic-pdf-image-extractor/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/semantic-pdf-image-extractor/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/sharepoint-file-creation/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/sharepoint-file-creation/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/sharepoint-list-formatter/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/sharepoint-list-formatter/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/sharepoint-list-insight-report-generator/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/sharepoint-list-insight-report-generator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/skill-authoring-coach/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/skill-authoring-coach/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/stakeholder-and-decision-map/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/stakeholder-and-decision-map/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/stoic-negotiator/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/stoic-negotiator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-associate-assist/answer-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-associate-assist/answer-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-associate-assist/policy-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-associate-assist/policy-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-associate-assist/product-compare/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-associate-assist/product-compare/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-associate-assist/promo-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-associate-assist/promo-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-associate-assist/question-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-associate-assist/question-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-task-promotion-execution/brief-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-task-promotion-execution/brief-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-task-promotion-execution/exception-raise/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-task-promotion-execution/exception-raise/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-task-promotion-execution/pack-ingest/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-task-promotion-execution/pack-ingest/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-task-promotion-execution/readiness-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-task-promotion-execution/readiness-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/store-task-promotion-execution/store-map/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/store-task-promotion-execution/store-map/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/study-flashcards/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/study-flashcards/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/style-analyzer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/style-analyzer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/supplier-disruption/disruption-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/supplier-disruption/disruption-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/supplier-disruption/disruption-writeup/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/supplier-disruption/disruption-writeup/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/supplier-disruption/mitigation-recommend/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/supplier-disruption/mitigation-recommend/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/supplier-disruption/shortage-impact-map/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/supplier-disruption/shortage-impact-map/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/supplier-disruption/supply-knowledge-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/supplier-disruption/supply-knowledge-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/template-based-document-generation/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/template-based-document-generation/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/time-expense-narrative-compliance/skills/activity-pull/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/time-expense-narrative-compliance/skills/activity-pull/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/time-expense-narrative-compliance/skills/code-map/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/time-expense-narrative-compliance/skills/code-map/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/time-expense-narrative-compliance/skills/exception-report/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/time-expense-narrative-compliance/skills/exception-report/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/time-expense-narrative-compliance/skills/guideline-check/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/time-expense-narrative-compliance/skills/guideline-check/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/time-expense-narrative-compliance/skills/narrative-draft/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/time-expense-narrative-compliance/skills/narrative-draft/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/tool-tracer/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/tool-tracer/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/travel-cost-estimator/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/travel-cost-estimator/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/vendor-contract-risk-review/SKILL.md",
+      "topic": "quality",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/vendor-contract-risk-review/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/wcag-power-platform/SKILL.md",
+      "topic": "documents",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/wcag-power-platform/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/what-to-use-when/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/what-to-use-when/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/whiteboard-to-infographic/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/whiteboard-to-infographic/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/wikipedia-human-style-writing/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/wikipedia-human-style-writing/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-brief/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-brief/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-iq-signalboard/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-iq-signalboard/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-iq-sphere/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-iq-sphere/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-order-assist/knowledge-retrieve/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-order-assist/knowledge-retrieve/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-order-assist/parts-readiness/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-order-assist/parts-readiness/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-order-assist/similar-work-rank/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-order-assist/similar-work-rank/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-order-assist/wo-intake/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-order-assist/wo-intake/SKILL.md"
+    },
+    {
+      "source": "microsoft/cat-agent-skills",
+      "path": "submissions/work-order-assist/work-order-writeup/SKILL.md",
+      "topic": "automation",
+      "tentative_priority": "P3",
+      "audit_state": "discovered",
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/main/submissions/work-order-assist/work-order-writeup/SKILL.md"
+    }
+  ]
+}
