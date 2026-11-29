@@ -16,7 +16,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/audio-transcribe/SKILL.md"
     },
     {
       "id": "bitrix-crm-comments",
@@ -36,7 +37,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/bitrix-crm-comments/SKILL.md"
     },
     {
       "id": "cad-dims",
@@ -68,7 +70,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/client-server-archive/AUDIT-SUMMARY.md"
     },
     {
       "id": "cn",
@@ -88,8 +91,9 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only",
-      "declared_name": "Калькуляции КП CN"
+      "audit_coverage": "sanitized_summary",
+      "declared_name": "Калькуляции КП CN",
+      "audit_path": "../skills/cn/AUDIT-SUMMARY.md"
     },
     {
       "id": "doc-to-markdown",
@@ -119,7 +123,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/doc-translate-inplace/SKILL.md"
     },
     {
       "id": "html-robocell-customer-cad",
@@ -132,7 +137,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html-robocell-customer-cad/AUDIT-SUMMARY.md"
     },
     {
       "id": "html-robocell-first-pass",
@@ -215,7 +221,8 @@
       ],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_summary",
+      "audit_path": "../skills/html3d-concept-qa/AUDIT-SUMMARY.md"
     },
     {
       "id": "human-writing",
@@ -309,7 +316,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/price-list-normalize/SKILL.md"
     },
     {
       "id": "robocell-cost-path",
@@ -335,7 +343,8 @@
       "requires": [],
       "status": "active",
       "origin": "existing",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/sharepoint-public-fetch/SKILL.md"
     },
     {
       "id": "siegmund-robocell-fixturing",
@@ -607,7 +616,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/website-archive-recovery/SKILL.md"
     },
     {
       "id": "mechanical-test-rig-qa",
@@ -640,7 +650,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/genealogy-source-triangulation/SKILL.md"
     },
     {
       "id": "supplier-quotation-brief",
@@ -658,7 +669,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/supplier-quotation-brief/SKILL.md"
     },
     {
       "id": "contract-payment-audit",
@@ -678,7 +690,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/contract-payment-audit/SKILL.md"
     },
     {
       "id": "industrial-vision-qualification",
@@ -697,7 +710,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-audit",
-      "audit_coverage": "index_only"
+      "audit_coverage": "sanitized_text",
+      "audit_path": "../skills/industrial-vision-qualification/SKILL.md"
     },
     {
       "id": "external-skill-discovery",
@@ -794,7 +808,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/cad-deterministic-validator/SKILL.md"
     },
     {
       "id": "cad-brep-mesh-health",
@@ -813,7 +828,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/cad-brep-mesh-health/SKILL.md"
     },
     {
       "id": "freecad-headless-workflow",
@@ -832,7 +848,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/freecad-headless-workflow/SKILL.md"
     },
     {
       "id": "parametric-geometry-guardrails",
@@ -850,7 +867,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/parametric-geometry-guardrails/SKILL.md"
     },
     {
       "id": "windows-winui-validation",
@@ -871,7 +889,8 @@
       ],
       "status": "active",
       "origin": "2026-11-19-reviewed-upstream-adaptation",
-      "audit_coverage": "index_only"
+      "audit_coverage": "full_text",
+      "audit_path": "../skills/windows-winui-validation/SKILL.md"
     },
     {
       "id": "browser-journey-qa",
